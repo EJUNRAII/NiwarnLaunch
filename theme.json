@@ -1,11 +1,11 @@
 {
-  "Revision": 2,
+  "Revision": 3,
   "Colors": {},
   "Texts": {
     "th|beta_key": "โค๊ดเทสเบต้า"
   },
   "PlayGlow": "#002C45",
-  "BgDim": 1.0,
+  "BgDim": 0.0,
   "Vignette": -1.0,
   "BgOnline": "",
   "BgSurvive": "",
