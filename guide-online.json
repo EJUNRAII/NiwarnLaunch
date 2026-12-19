@@ -1,0 +1,962 @@
+{
+  "Schema": 3,
+  "Edition": "Online",
+  "Revision": 4,
+  "Updated": "2026-12-19T06:23:57.5478209Z",
+  "Source": "https://www.homesweethomegame.com/",
+  "Categories": [
+    {
+      "Id": "e01415ba076b45ad92f6250f2cc4cbf9",
+      "Title": "เริ่มต้นสำหรับผู้เล่นใหม่",
+      "TitleEn": "Getting started for new players",
+      "Entries": [
+        {
+          "Id": "409e371e647642fd82344c4fe6b41562",
+          "Title": "ศัพท์ที่ควรรู้",
+          "Body": "• ผู้มาเยือน (Visitor): ฝั่งผู้เล่นทั่วไป ต้องหนีหรือสู้ผู้คุม\n• ผู้คุม (Warden): ฝั่งผู้ล่า แต่ละตัวมีความสามารถเฉพาะ\n• นิวรณ์ (Nivarana): โลกที่ผู้เล่นถูกกักไว้ — ชื่อโหมดต่าง ๆ มาจากคำนี้\n• พิธี / แท่นพิธี (Ritual / Altar): ผู้มาเยือนต้องสวดทำพิธีให้ครบเพื่อปลดปล่อย\n• เครื่องราง (Relic): ไอเทมติดตัวของผู้มาเยือน อัปเกรดได้ 4 เลเวล\n• คำสาป (Curse): ไอเทมติดตัวของผู้คุม อัปเกรดได้ 4 เลเวล\n• เพิร์ค (Perk): ความสามารถเสริมที่เลือกติดตัวได้\n• Aura: เส้นเรืองแสงที่ทำให้เห็นตัวผู้เล่น/ของผ่านกำแพง\n• Bloodlust / Thirst: มาตรวัดความกระหายเลือดของผู้คุม\n• ผ่านด่านพิธี: ทำพิธีครบ 3 ครั้งจะเปิดทางออก (ประตูนิวรณ์)",
+          "TitleEn": "Terms worth knowing",
+          "BodyEn": "• Visitor: the regular player side. Escape from, or fight, the Warden.\n• Warden: the hunter side. Every Warden has its own abilities.\n• Nivarana: the world the players are trapped in — the mode names come from this word.\n• Ritual / Altar: Visitors must complete the prayer ritual to be released.\n• Relic: a Visitor's personal item, upgradeable through 4 levels.\n• Curse: a Warden's personal item, upgradeable through 4 levels.\n• Perk: an extra ability you can equip.\n• Aura: the glowing outline that reveals players/items through walls.\n• Bloodlust / Thirst: the Warden's bloodlust meter.\n• Clearing the rituals: finishing 3 rituals opens the way out (the Nivarana gate).",
+          "Images": []
+        },
+        {
+          "Id": "c53d434c417c4debb13775ff7c696b90",
+          "Title": "Home Sweet Home Online คืออะไร",
+          "Body": "เกมสยองขวัญแนวผู้ล่า-ผู้ถูกล่า จากค่าย Yggdrazil Group (ไทย) ผู้เล่นจะได้สัมผัสทั้งฝั่ง \"ผู้มาเยือน\" (Visitor) ที่ต้องเอาตัวรอด และฝั่ง \"ผู้คุม\" (Warden) ที่ล่าผู้มาเยือน ภายใต้แนวคิดว่าคุณเป็นได้ทั้งผู้ล่าและเหยื่อในเกมเดียว\n\nข้อมูลในคู่มือนี้อ้างอิงจากเว็บไซต์ทางการ และแอดมินสามารถแก้ไขได้ตลอดเวลา — ทุกคนจะเห็นการเปลี่ยนแปลงภายในประมาณ 1 นาทีโดยไม่ต้องโหลดแลนเชอร์ใหม่",
+          "TitleEn": "What is Home Sweet Home Online?",
+          "BodyEn": "A hunter-versus-hunted horror game from Yggdrazil Group (Thailand). You play both sides: the \"Visitor\" who must survive, and the \"Warden\" who hunts the Visitors — the idea being that you can be both predator and prey in the same game.\n\nThe information in this guide is based on the official website and can be edited by the admins at any time — everybody sees the changes within about 1 minute, without reinstalling the launcher.",
+          "Images": [
+            "https://image.makewebcdn.com/makeweb/m_1920x0/8hVEq03bV/DefaultData/Logo_Home_Sweet_Home_Online_V02.png?v=202405291424"
+          ]
+        },
+        {
+          "Id": "2975d15966b54011a5a906ffd3c90d04",
+          "Title": "เคล็ดลับเบื้องต้น",
+          "Body": "• ลองเล่นโหมดกรงวิญญาณ (Cage of Souls) ก่อน เพราะเรียบง่ายกว่า: ผู้คุม 1 คน vs ผู้มาเยือน 4 คน\n• ผู้มาเยือนแต่ละคนมีบทบาทต่างกัน — บางคนล่อ บางคนสู้ บางคนทำพิธี ดูที่หมวด \"ผู้มาเยือน\"\n• ไอเทมโจมตีผู้คุมจะแรงขึ้นตามจำนวนพิธีที่ทำเสร็จ (0/1/2/3 พิธี = 1% / 10% / 50% / 100% ของดาเมจ)\n• ดูหมวด \"ไอเทม\" เพื่อรู้ว่าน้ำมนต์ ข้าวสาร ไม้หวาย ฯลฯ ทำอะไรได้บ้าง\n• เพิร์คของแต่ละฝั่งช่วยพลิกเกมได้ — ดูหมวดเพิร์คก่อนเลือก\n• โหมดจัดอันดับ (Rank) เปิดเป็นช่วงเวลา และไม่เลือกตัวซ้ำกันได้",
+          "TitleEn": "Basic tips",
+          "BodyEn": "• Try Cage of Souls mode first, it is simpler: 1 Warden vs 4 Visitors.\n• Every Visitor has a different role — some lure, some fight, some perform the rituals. See the \"Visitors\" category.\n• Items that attack the Warden get stronger with the number of completed rituals (0/1/2/3 rituals = 1% / 10% / 50% / 100% of the damage).\n• See the \"Items\" category to learn what holy water, blessed rice, rattan canes and so on do.\n• Each side's perks can turn a match around — read the perk categories before choosing.\n• Ranked mode (Rank) is open in time windows, and characters cannot be picked twice.",
+          "Images": []
+        },
+        {
+          "Id": "d9bf9574da6d493b87480e3be4476270",
+          "Title": "การใช้แลนเชอร์ (สรุป)",
+          "Body": "• แท็บเกม: เลือกเกม Online/Survive, เลือกไฟล์ HSHO.exe แล้วกด PLAY\n• ช่องเซิร์ฟเวอร์: Release สำหรับเล่นปกติ, Dev (Beta Test) สำหรับผู้มี Beta key\n• แท็บประกาศ: ข่าวสารจากแอดมิน\n• แท็บอัปเดตแลนเชอร์: ประวัติอัปเดต และเลขเวอร์ชันที่คุณใช้อยู่\n• แท็บคู่มือ (หน้านี้): ข้อมูลเกมสำหรับผู้เล่นใหม่\n• แท็บยูทิลิตี้: เครื่องมือซ่อมแซม/วินิจฉัย\n• แลนเชอร์จะบังคับอัปเดตเองเมื่อมีเวอร์ชันใหม่ — เลขเวอร์ชันปัจจุบันดูได้ใต้โลโก้มุมซ้ายบน และที่หัวหน้าคู่มือ",
+          "TitleEn": "Using the launcher (summary)",
+          "BodyEn": "• GAMES tab: choose Online/Survive, select HSHO.exe and press PLAY.\n• Server channel: Release for normal play, Dev (Beta Test) for people with a Beta key.\n• ANNOUNCEMENT tab: news from the admins.\n• LAUNCHER UPDATE tab: update history, and the version number you are running.\n• GUIDE tab (this page): game information for new players.\n• UTILITIES tab: repair / diagnostic tools.\n• The launcher forces an update by itself when a new version is out — the current version is always shown in the bottom-right corner of the window.",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "6e9e3668734d4eb38665ffc2dc46ee54",
+      "Title": "โหมดเกม",
+      "TitleEn": "Game modes",
+      "Entries": [
+        {
+          "Id": "cd83f8cc742b4b9398816f32960ef9e5",
+          "Title": "กรงวิญญาณ (Cage of Souls) — เอาชีวิตรอด",
+          "Body": "ผู้คุม 1 คน vs ผู้มาเยือน 4 คน\n\nผู้มาเยือน: ต้องหาทางออกจากนิวรณ์ด้วยตัวเอง วิธีที่ดีที่สุดขึ้นกับบทบาทที่เลือก ความสามารถของแต่ละคนเสริมกัน — บางคนเป็นเหยื่อล่อ บางคนสู้กับผู้คุม บางคนทำพิธีเพื่อแหกวงล้อมออกไป\n\nผู้คุม: ต้องล่าผู้มาเยือนให้ครบ 4 คน โดยตัวเองต้องไม่ตาย ผู้คุมแต่ละตัวมีความสามารถพิเศษต่างกัน วิธีล่าจึงต่างกัน\n\nเมื่อทำพิธีเสร็จ: ผู้มาเยือนที่เหลือเลือกจุดจบได้ — หนีออกทางออกคนเดียว หรือรวมกำลังกันฆ่าผู้คุม",
+          "TitleEn": "Cage of Souls — survival",
+          "BodyEn": "1 Warden vs 4 Visitors.\n\nVisitors: find a way out of the Nivarana on your own. The best method depends on the role you pick. Everyone's abilities complement each other — some act as bait, some fight the Warden, some perform the rituals to break out of the encirclement.\n\nWarden: hunt down all 4 Visitors without dying yourself. Every Warden has different special abilities, so every Warden hunts differently.\n\nWhen the rituals are finished: the remaining Visitors choose their ending — escape through the exit alone, or join forces and kill the Warden.",
+          "Images": []
+        },
+        {
+          "Id": "dd21c144cfe84719af87335556aebcda",
+          "Title": "ตัดนิวรณ์ (Cut Nivarana) — 4 vs 4 ล่าวิญญาณ",
+          "Body": "สองทีม ทีมละ 4 ผู้มาเยือน\n\n• ผู้มาเยือนทั้ง 4 คนทำพิธีอัญเชิญ \"วิญญาณผู้คุม\" เมื่อสำเร็จจะได้วิญญาณผู้คุม 1 ดวง\n• คนที่ถือวิญญาณผู้คุมเรียกมันออกมาเพื่อกลายเป็นผู้คุมและล่าผู้มาเยือนฝั่งตรงข้ามได้\n• พลังของผู้คุมอ่อนลงตามเวลา และชีวิตลดลงเรื่อย ๆ ผู้มาเยือนต้องทำพิธีอีกครั้งเพื่อเสริมพลังผู้คุมของทีม หรือเก็บวิญญาณไว้ให้ผู้คุมคนต่อไป\n\nเงื่อนไขชนะ:\n• ทีมที่เก็บวิญญาณผู้มาเยือนได้มากกว่าเมื่อหมดเวลา ชนะ (ถ้าเสมอ จะเพิ่มเวลา)\n• ทีมที่กำจัดผู้มาเยือนของอีกทีมได้ก่อน ชนะ\n\nกรรม (Karma): เมื่อผู้คุมกลับเป็นผู้มาเยือน จะได้กรรมตามจำนวนวิญญาณผู้มาเยือนที่ฆ่าไว้ และถ้าผู้คุมของอีกทีมฆ่าผู้มาเยือนคนนั้น ทีมตรงข้ามจะได้กรรมเป็นคะแนนโบนัส",
+          "TitleEn": "Cut Nivarana — 4 vs 4 soul hunt",
+          "BodyEn": "Two teams of 4 Visitors each.\n\n• All 4 Visitors on a team perform the ritual to summon a \"Warden Soul\". When it succeeds, the team gets one Warden Soul.\n• Whoever holds the Warden Soul can call it out to become a Warden and hunt the Visitors of the opposing team.\n• The Warden's power weakens over time and its life drains steadily. Visitors must perform the ritual again to strengthen their team's Warden, or keep the soul for the next Warden.\n\nWin conditions:\n• The team that has collected more Visitor souls when time runs out wins (if tied, extra time is added).\n• The team that eliminates the other team's Visitors first wins.\n\nKarma: when a Warden turns back into a Visitor they receive karma equal to the number of Visitor souls they killed, and if that Visitor is then killed by the other team's Warden, the opposing team receives the karma as bonus points.",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "3ad908c0198b4011b84e62b344da9348",
+      "Title": "โหมดจัดอันดับ (Rank)",
+      "TitleEn": "Ranked mode (Rank)",
+      "Entries": [
+        {
+          "Id": "131cac6856d846db8bf244b3eab71414",
+          "Title": "ภาพรวม",
+          "Body": "• อันดับฝั่งผู้คุม (Warden) และผู้มาเยือน (Visitor) แยกกัน คะแนนไม่เกี่ยวข้องกัน\n• ระดับ: บรอนซ์ → ซิลเวอร์ → โกลด์ → แพลตตินัม → ระดับสีแดง\n• บรอนซ์–แพลตตินัม มี 5 ขั้น (V ถึง I) ระดับแดงไม่มีขั้น (ผู้มาเยือนเรียก \"วิยู\" ผู้คุมเรียก \"อเวจี\") ใช้ดาวสะสม\n• ดาวที่ต้องใช้เลื่อนขั้น: Bronze 3, Silver 4, Gold 5, Platinum 5\n• ช่วงเวลาเปิดเล่น: 04:00–06:00, 12:00–14:00, 20:00–22:00\n• รางวัล: โบนัสเงินในเกม +25%\n• มีตารางอันดับ Season 2 และ Season 3 บนเว็บไซต์ทางการ",
+          "TitleEn": "Overview",
+          "BodyEn": "• Warden and Visitor rankings are separate; the scores are unrelated.\n• Tiers: Bronze → Silver → Gold → Platinum → Red tier.\n• Bronze–Platinum have 5 divisions (V to I). The Red tier has no divisions (called \"Wiyu\" for Visitors and \"Awechi\" for Wardens) and uses accumulated stars.\n• Stars needed to advance: Bronze 3, Silver 4, Gold 5, Platinum 5.\n• Open play windows: 04:00–06:00, 12:00–14:00, 20:00–22:00.\n• Reward: +25% in-game money bonus.\n• Season 2 and Season 3 leaderboards are on the official website.",
+          "Images": []
+        },
+        {
+          "Id": "28f4b78131804dad932e4006405afea8",
+          "Title": "กติกาในห้อง",
+          "Body": "• ผู้มาเยือนเลือกตัวละครซ้ำกันไม่ได้ ถ้าไม่เลือก ระบบสุ่มจากตัวที่มีให้\n• ผู้มาเยือนใช้เพิร์คและเครื่องรางซ้ำกันได้\n• แมพแสดงในล็อบบี้ ผู้มาเยือนจะไม่รู้ว่าผู้คุมคือตัวไหนจนถึงหน้าสรุปผล",
+          "TitleEn": "Room rules",
+          "BodyEn": "• Visitors cannot pick the same character. If you do not pick, the system randomly assigns one of the remaining characters.\n• Visitors may use the same perks and relics as each other.\n• The map is shown in the lobby. Visitors will not know which Warden it is until the results screen.",
+          "Images": []
+        },
+        {
+          "Id": "605db7772e2b4becb58c8aa7307513c6",
+          "Title": "คะแนนฝั่งผู้คุม",
+          "Body": "• ผู้มาเยือนตายครั้งแรก +2 และตายถาวร +2 (สูงสุด 4 ต่อคน รวม 16)\n\nคะแนนที่ใช้ได้ดาว (ได้/รักษา):\n• Bronze: 6 ได้ดาว\n• Silver: 8 ได้ / 6 รักษา\n• Gold: 10 ได้ / 8 รักษา\n• Platinum: 12 ได้ / 10 รักษา\n• Red: 14 ได้ / 12 หรือต่ำกว่าเสียดาว",
+          "TitleEn": "Warden scoring",
+          "BodyEn": "• First Visitor death +2 and permanent death +2 (max 4 per Visitor, 16 in total).\n\nPoints that earn stars (earn / keep):\n• Bronze: 6 to earn a star\n• Silver: 8 earn / 6 keep\n• Gold: 10 earn / 8 keep\n• Platinum: 12 earn / 10 keep\n• Red: 14 earn / 12 or lower loses a star",
+          "Images": []
+        },
+        {
+          "Id": "0c353c7dde0348fa953cb69d83074c79",
+          "Title": "คะแนนฝั่งผู้มาเยือน",
+          "Body": "กำจัดผู้คุมได้: พิธีที่ทำสำเร็จครั้งละ +2 (สูงสุด 6) + 10 แต้มเมื่อเอาชนะผู้คุม (ต้องยังมีชีวิตอยู่ในสนาม) รวมสูงสุด 16\nหนีออกมาได้: พิธีครั้งละ +2 (สูงสุด 6) + 2 เมื่อหนีสำเร็จ รวมสูงสุด 8\nผู้มาเยือนที่ตายถาวรนับเฉพาะพิธีที่ทำตอนยังมีชีวิต\n\nคะแนนที่ใช้ได้ดาว (ได้/รักษา):\n• Bronze: 6\n• Silver: 8 / 6\n• Gold: 14 / 8\n• Platinum: 16 / 8\n• Red: 16 ได้ / 14 หรือต่ำกว่าเสียดาว",
+          "TitleEn": "Visitor scoring",
+          "BodyEn": "Eliminating the Warden: each completed ritual +2 (max 6) + 10 points for defeating the Warden (you must still be alive on the map), up to 16 in total.\nEscaping: each ritual +2 (max 6) + 2 for escaping, up to 8 in total.\nA Visitor who has permanently died only counts the rituals completed while still alive.\n\nPoints that earn stars (earn / keep):\n• Bronze: 6\n• Silver: 8 / 6\n• Gold: 14 / 8\n• Platinum: 16 / 8\n• Red: 16 earn / 14 or lower loses a star",
+          "Images": []
+        },
+        {
+          "Id": "a4bec75ff7594cf18e49f5322df9d90b",
+          "Title": "หลุดการเชื่อมต่อ และเงื่อนไขอื่น",
+          "Body": "• หลุดภายใน 5 นาทีแรก: ผู้เล่นที่เหลือโหวตยกเลิกเกมได้โดยไม่เสียดาว\n• ผู้มาเยือนหลุดเกิน 5 นาที นับเป็นตายถาวร ผู้คุมหลุดเกิน 5 นาที นับเป็นถูกจำกัด\n• ผู้เล่นที่หลุดเสียดาว 1 ดวง\n• ผู้มาเยือนที่หนีต้องไม่อยู่ในรูปวิญญาณ ผู้มาเยือนรูปวิญญาณยังนับว่าอยู่ในสนาม และถ้าทุกคนเป็นวิญญาณจะนับเป็นตายถาวร",
+          "TitleEn": "Disconnects and other conditions",
+          "BodyEn": "• Disconnect within the first 5 minutes: the remaining players can vote to cancel the match without losing stars.\n• A Visitor who is disconnected for more than 5 minutes counts as permanently dead; a Warden disconnected for more than 5 minutes counts as restricted.\n• A player who disconnects loses 1 star.\n• A Visitor who escapes must not be in soul form. Visitors in soul form still count as being on the map, and if everyone is a soul it counts as a permanent death.",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "7db55ee4e7e14785a09a42f987c71162",
+      "Title": "ผู้มาเยือน (Visitors)",
+      "TitleEn": "Visitors",
+      "Entries": [
+        {
+          "Id": "ccf0b72eead047e5876effca73913b77",
+          "Title": "ติม (Tim) — หัวหน้าวิศวกร",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 2 · ความชำนาญ 2 · Cost 5\n\nเพิร์คประจำตัว — มีดนวโลหะ: ถ้าไม่ถืออะไรครบ 20 วินาที จะได้มีดนวโลหะ ขว้างใส่ผู้คุมทำให้ผู้คุมมึน 1 วินาที\n\nเครื่องราง — มีดหมอหลวงพ่อเดิม (ไม้หวาย): กดโจมตีค้าง 1 วินาที เพิ่มเวลามึนผู้คุม Lv1 +0.3 · Lv2 +0.5 · Lv3 +1 · Lv4 +1.5 วินาที",
+          "TitleEn": "Tim — Chief Engineer",
+          "BodyEn": "Stats: HP 2 · Stamina 2 · Skill 2 · Cost 5\n\nSignature perk — Metal Knife: if you hold nothing for 20 seconds you receive a metal knife. Throw it at the Warden to stun it for 1 second.\n\nRelic — Luang Phor Derm's Doctor Knife (rattan cane): hold attack for 1 second to add stun time on the Warden. Lv1 +0.3 · Lv2 +0.5 · Lv3 +1 · Lv4 +1.5 seconds.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/0/8hVEq03bV/DefaultData/Tim_1.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/0/8hVEq03bV/Skill/Tim_perk_Nona_MetalKnife.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/0/8hVEq03bV/CurseRelic/Icon_Relic_Tim.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "8a9f00ccba5041b2b85127bd051fa17d",
+          "Title": "เจน (Jane) — นักเขียนอิสระ",
+          "Body": "ค่าสถานะ: HP 1 · Stamina 4 · ความชำนาญ 2 · Cost 6\n\nสกิล — โอกาสครั้งที่สอง: หลังตาย ถ้าไม่มีผู้มาเยือนคนอื่นเก็บวิญญาณภายใน 90 วินาที ฟื้นเองได้ด้วย HP ครึ่งหนึ่ง ถ้าคนอื่นชุบให้จะได้ HP เต็ม\n\nเครื่องราง — เบี้ยแก้หลวงเปิ่น: เปลี่ยนเข็มฉีดยาเป็นฟื้น HP ต่อเนื่อง Lv1 7 · Lv2 8 · Lv3 10 · Lv4 12 HP/วินาที",
+          "TitleEn": "Jane — Freelance Writer",
+          "BodyEn": "Stats: HP 1 · Stamina 4 · Skill 2 · Cost 6\n\nSkill — Second Chance: after dying, if no other Visitor picks up your soul within 90 seconds you revive on your own with half HP. If another Visitor revives you, you get full HP.\n\nRelic — Luang Poen's Cowrie Charm: turns the syringe into continuous HP recovery. Lv1 7 · Lv2 8 · Lv3 10 · Lv4 12 HP/second.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Jane.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Jane_perk_Second_Chance.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Jane.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "099533a357a14821a0966d9ee4a275d6",
+          "Title": "นิภา (Nipa) — นักเรียน",
+          "Body": "ค่าสถานะ: HP 1 · Stamina 2 · ความชำนาญ 4 · Cost 5\n\nสกิล — สัมผัสที่หก: กด R เห็นผู้คุม 3 วินาที เมื่อชาร์จเต็ม ออร่าของนิภาจะแสดงให้ผู้คุมเห็น 3 วินาที\n\nเครื่องราง — แหวนหลวงพ่อโอน: เปลี่ยนน้ำมนต์เป็นแอ่งรัศมี 2 ม. ทำดาเมจต่อเนื่อง Lv1 5/วิ นาน 3 วิ · Lv2 5/วิ 4 วิ · Lv3 5/วิ 5 วิ · Lv4 10/วิ 5 วิ",
+          "TitleEn": "Nipa — Student",
+          "BodyEn": "Stats: HP 1 · Stamina 2 · Skill 4 · Cost 5\n\nSkill — Sixth Sense: press R to see the Warden for 3 seconds. When fully charged, Nipa's aura is shown to the Warden for 3 seconds.\n\nRelic — Luang Phor Aon's Ring: turns holy water into a 2 m radius puddle that deals continuous damage. Lv1 5/s for 3 s · Lv2 5/s for 4 s · Lv3 5/s for 5 s · Lv4 10/s for 5 s.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Nipa.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Student_perk.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Nipa.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "06b608913f89441e845d18e3a6e2ae23",
+          "Title": "น้าเป้ (Uncle Pae) — ผู้รักษาความปลอดภัย",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 4 · ความชำนาญ 1 · Cost 6\n\nเพิร์คประจำตัว — ยามไม่เหงา: เห็นออร่าของผู้มาเยือนคนอื่น\n\nเครื่องราง — ตาแหลว: ติดที่วงกบประตูสร้างกำแพงกันทาง Lv1 ติด 5 วิ กำแพง 2 วิ · Lv2 ติด 4 วิ กำแพง 2 วิ · Lv3 ติด 3 วิ กำแพง 2 วิ · Lv4 ติด 3 วิ กำแพง 3 วิ",
+          "TitleEn": "Uncle Pae — Security Guard",
+          "BodyEn": "Stats: HP 2 · Stamina 4 · Skill 1 · Cost 6\n\nSignature perk — Lonely No More: you can see the auras of the other Visitors.\n\nRelic — Taa Laew: attach it to a door frame to create a blocking wall. Lv1 5 s to attach, 2 s wall · Lv2 4 s / 2 s · Lv3 3 s / 2 s · Lv4 3 s / 3 s.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/NaPae.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Seguard_perk.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Pae.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "72039b365c7b4c86b7d6f0f6c14148b4",
+          "Title": "อ๋อง (Ong) — หัวหน้าแก๊งมอเตอร์ไซค์",
+          "Body": "ค่าสถานะ: HP 4 · Stamina 1 · ความชำนาญ 1 · Cost 6\n\nพาสซีฟ — บ้าเลือด: เมื่อ HP ต่ำกว่า 50% อาวุธทุกชนิดได้พลังโจมตีพื้นฐาน +15 และไม่ช้าลงหลังตีโดน\n\nเครื่องราง — ลูกอมหลวงปู่ทิม: กดโจมตีค้าง 1 วินาที ได้พลังโจมตีเพิ่ม Lv1 +4 · Lv2 +5 · Lv3 +6 · Lv4 +7",
+          "TitleEn": "Ong — Motorcycle Gang Leader",
+          "BodyEn": "Stats: HP 4 · Stamina 1 · Skill 1 · Cost 6\n\nPassive — Berserker: when HP drops below 50%, every weapon gets +15 base attack power and is not slowed after a hit.\n\nRelic — Luang Pu Thim's Candy: hold attack for 1 second to gain bonus attack power. Lv1 +4 · Lv2 +5 · Lv3 +6 · Lv4 +7.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Vanz.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Vanz_perk_Berserker.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Ong.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "ad05727bfa2d4406b7c49faafe6781f3",
+          "Title": "ยูริ (Yuri) — บล็อกเกอร์",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 2 · ความชำนาญ 3 · Cost 5\n\nสกิล — ลั่นแฟลช: ถ้าไม่ถืออะไร 20 วินาที จะได้กล้อง แฟลชใส่ผู้คุมทำให้มองไม่เห็น 4 วินาที และใบ้สกิล 5 วินาที (โล่อมตะยังกันได้)\n\nเครื่องราง — ยาคุโอเกะ โอมาโมริ: อัปเกรดข้าวสารเสก ขว้างแต่ละครั้งได้ข้าวเพิ่ม 2 เม็ด Lv1 โจมตี +2 ใบ้ 0.5 วิ · Lv2 +3 / 1 วิ · Lv3 +4 / 1.5 วิ · Lv4 +5 / 2 วิ",
+          "TitleEn": "Yuri — Blogger",
+          "BodyEn": "Stats: HP 2 · Stamina 2 · Skill 3 · Cost 5\n\nSkill — Flash: if you hold nothing for 20 seconds you receive a camera. Flash the Warden to blind it for 4 seconds and silence its skills for 5 seconds (an immortality shield still blocks it).\n\nRelic — Yakuoke Omamori: upgrades blessed rice. Each throw gives 2 extra grains. Lv1 attack +2, silence 0.5 s · Lv2 +3 / 1 s · Lv3 +4 / 1.5 s · Lv4 +5 / 2 s.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Yuri.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Yuri_perk_FlashShutter.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Yuri.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "af13c0b2701f455db5ecb1a411d03be7",
+          "Title": "อ๊อฟ (Aof) — นักศึกษาแพทย์",
+          "Body": "ค่าสถานะ: HP 3 · Stamina 2 · ความชำนาญ 2 · Cost 5\n\nสกิล — ไฟท์ไฝว์ผี: ถ้าไม่ถืออะไร 18 วินาที จะต่อยผู้คุมมือเปล่าได้ ดาเมจ 10 และมึน 1 วินาที (ถือประคำ มึน 1.5 วินาที)\n\nเครื่องราง — ลูกประคำหลวงพ่ออุตตะมะ: ตีโดนแล้วโจมตีเพิ่มได้อีก 1 ครั้ง (เฉพาะตอน HP เกิน 50%) แต่พลังโจมตีลด Lv1 −20 · Lv2 −15 · Lv3 −10 · Lv4 −5",
+          "TitleEn": "Aof — Medical Student",
+          "BodyEn": "Stats: HP 3 · Stamina 2 · Skill 2 · Cost 5\n\nSkill — Fight the Ghost: if you hold nothing for 18 seconds you can punch the Warden bare-handed for 10 damage and a 1 second stun (1.5 seconds if you hold a rosary).\n\nRelic — Luang Phor Uttama's Rosary: after a hit you can attack once more (only while HP is above 50%), but attack power is reduced. Lv1 −20 · Lv2 −15 · Lv3 −10 · Lv4 −5.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Aof.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Aof_perk_LetFightGhost.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Aof.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "be64152d36e14f479d3ac8d8c2363468",
+          "Title": "ปิ๊ง (Ping / ซีบิง) — เกมเมอร์",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 2 · ความชำนาญ 1 · Cost 6\n\nสกิล — ทาสแมว: มีแมวตามตลอด กดปุ่มเพิร์คผู้รอดชีวิตเพื่อสลับของในมือกับแมว และเก็บของได้ไกลสุด 6 เมตร\n\nเครื่องราง — เพชรตาแมวสีสวาท: เข็มฉีดยาใช้เวลา 2 วินาที และฟื้น HP ต่อเนื่อง 5 วินาที (หยุดเมื่อถูกโจมตี) Lv1 6 · Lv2 7 · Lv3 8 · Lv4 10 HP/วินาที",
+          "TitleEn": "Ping (Zbing) — Gamer",
+          "BodyEn": "Stats: HP 2 · Stamina 2 · Skill 1 · Cost 6\n\nSkill — Cat Slave: a cat follows you everywhere. Press the survivor-perk button to swap the item in your hand with the cat, and you can pick items up from up to 6 meters away.\n\nRelic — Grey Cat's-Eye Diamond: the syringe takes 2 seconds and heals continuously for 5 seconds (stops when you are attacked). Lv1 6 · Lv2 7 · Lv3 8 · Lv4 10 HP/second.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Zbingz.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/CatLover.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Zbing.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "cf92b4e832a944c194e78991b74f95fd",
+          "Title": "ดอน (Don) — คนขับรถบัสสาธารณะ",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 3 · ความชำนาญ 1 · Cost 6\n\nเพิร์คประจำตัว — ไม้หวายเจ็ดป่าช้า: ไม้หวายใช้ได้เพิ่ม 2 ครั้ง ทำผู้คุมมึน 2 วินาที และโชว์ออร่าผู้คุม 5 วินาที\n\nเครื่องราง — ท้าวเวสสุวรรณ: ไม้หวายตีโดนตอนผู้คุมมีโล่อมตะ จะลดเวลาโล่ Lv1 −1 · Lv2 −2 · Lv3 −3 · Lv4 −5 วินาที",
+          "TitleEn": "Don — Public Bus Driver",
+          "BodyEn": "Stats: HP 2 · Stamina 3 · Skill 1 · Cost 6\n\nSignature perk — Seven Graveyards Rattan: the rattan cane gets 2 extra uses, stuns the Warden for 2 seconds and shows the Warden's aura for 5 seconds.\n\nRelic — Thao Wessuwan: if the rattan cane hits while the Warden has an immortality shield, it reduces the shield time. Lv1 −1 · Lv2 −2 · Lv3 −3 · Lv4 −5 seconds.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Don.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Don_perk_Unholy_Rattan.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Icon_Relic_Don.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "5ddc33f8770d4ab9bdc233f73d240bc0",
+          "Title": "มิวมิว (MewMew) — ไอดอล",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 2 · ความชำนาญ 2 · Cost 5\n\nสกิล — สู้ ๆ เด้อ: ต้องถือเข็มฉีดยา กด R เต้น ฟื้น 15 HP/วินาที ให้เพื่อนในระยะ 4 ม. และ 7 HP/วินาทีให้ตัวเอง\n\nเครื่องราง — พระพุทธชินราช: ยาที่ใช้เองอัตโนมัติเมื่อจะโดนดาเมจถึงตาย Lv1 ฟื้น 20 คูลดาวน์ 165 วิ · Lv2 25 / 150 · Lv3 30 / 135 · Lv4 35 / 120",
+          "TitleEn": "MewMew — Idol",
+          "BodyEn": "Stats: HP 2 · Stamina 2 · Skill 2 · Cost 5\n\nSkill — Cheer Up: you must hold a syringe; press R to dance, healing 15 HP/second to friends within 4 m and 7 HP/second to yourself.\n\nRelic — Phra Phuttha Chinnarat: a medicine that is used automatically when you would take lethal damage. Lv1 heals 20, cooldown 165 s · Lv2 25 / 150 · Lv3 30 / 135 · Lv4 35 / 120.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/MewMew.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_CheerUp.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Mewmew.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "7bfae940b7f4469e9a9650a7551175ca",
+          "Title": "มานพ (Manop) — นักเรียนช่าง",
+          "Body": "ค่าสถานะ: HP 3 · Stamina 2 · ความชำนาญ 2 · Cost 6\n\nเพิร์คประจำตัว — ซ่อมได้: หลังเปิดกล่องเสบียง/กล่องพิธีครบ 3 กล่อง ซ่อมรอยทะลุกำแพงใกล้ประตูและรอยที่ผู้คุมพังได้ และจะรู้เมื่อกำแพงที่สร้างถูกทำลาย\n\nเครื่องราง — ตะกรุดโทนหลวงพ่อเดิม (สายสิญจน์): ตรึงและใบ้สกิลเป้าหมาย Lv1 1 วิ ดาเมจ 80 · Lv2 1.5 วิ 80 · Lv3 2 วิ 80 · Lv4 2.5 วิ 100",
+          "TitleEn": "Manop — Mechanic Student",
+          "BodyEn": "Stats: HP 3 · Stamina 2 · Skill 2 · Cost 6\n\nSignature perk — Fixable: after opening 3 supply/ritual boxes you can repair wall breaches near doors and breaches made by the Warden, and you are alerted when a wall you built is destroyed.\n\nRelic — Luang Phor Derm's Single Takrut (sacred thread): pins and silences the target. Lv1 1 s, 80 damage · Lv2 1.5 s, 80 · Lv3 2 s, 80 · Lv4 2.5 s, 100.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Manop.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_Barricade.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Manop.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "294f8d29208c4db09faa8425c79b9153",
+          "Title": "เจสซี่ (Jessi) — ดีเจ",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 2 · ความชำนาญ 3 · Cost 5\n\nสกิล — เพลงมา: วางลำโพง 1 ตัว เปิดเพลงรัศมี 8 ม. ผู้คุมในระยะเดินช้าลง 50 หน่วย ทุก 30 วินาทีสร้างการแจ้งเตือนปลอมให้ผู้คุม (ผู้คุมที่อยู่ในรัศมีเสียงจะไม่ได้รับ) ผู้คุมทำลายลำโพงได้ หลังพังต้องรอ 20 วินาทีจึงวางใหม่\n\nเครื่องราง — แหวนขนหางช้าง: อัปเกรดน้ำมนต์ ขว้างได้เพิ่ม 2 ครั้ง ดาเมจเหลือ 5 และมองไม่เห็นนานขึ้น (ไม่ซ้อนกัน) Lv1 +0.5 · Lv2 +1 · Lv3 +1.5 · Lv4 +2 วินาที",
+          "TitleEn": "Jessi — DJ",
+          "BodyEn": "Stats: HP 2 · Stamina 2 · Skill 3 · Cost 5\n\nSkill — Music On: place one speaker that plays music in an 8 m radius. Wardens inside the radius move 50 units slower. Every 30 seconds it creates a fake alert for the Warden (Wardens inside the sound radius do not receive it). The Warden can destroy the speaker; after it breaks you must wait 20 seconds before placing a new one.\n\nRelic — Elephant-Tail Hair Ring: upgrades holy water. 2 extra throws, damage reduced to 5, and a longer blind (does not stack). Lv1 +0.5 · Lv2 +1 · Lv3 +1.5 · Lv4 +2 seconds.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Jessi.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Jessi_Perk.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Jessi.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "87e74505247346d28dc409cb79ddfd62",
+          "Title": "ไอช่า (Aisha) — ครีเอเทอร์เสมือน",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 2 · ความชำนาญ 1 · Cost 5\n\nสกิล — ไฟท์โตะ: ตะโกนให้ตัวเองและเพื่อนใกล้ ๆ +10 Stamina และ +50 ความเร็ว 4 วินาที (ถ้าใช้กับไอช่าอีกคน เหลือ +40) คูลดาวน์ 60 วินาที\n\nเครื่องราง — แก้วขนเหล็ก: เครื่องดื่มใช้ได้ 2 ครั้ง ครั้งละ 2 วินาที Lv1 +20 Stamina · Lv2 +30 · Lv3 +40 · Lv4 +50 (ความเร็ว +30 ทุกเลเวล)",
+          "TitleEn": "Aisha — Virtual Creator",
+          "BodyEn": "Stats: HP 2 · Stamina 2 · Skill 1 · Cost 5\n\nSkill — Fight-oh: shout to give yourself and nearby friends +10 Stamina and +50 speed for 4 seconds (when used with another Aisha it drops to +40). Cooldown 60 seconds.\n\nRelic — Steel-Wool Cup: drinks can be used 2 times, 2 seconds each. Lv1 +20 Stamina · Lv2 +30 · Lv3 +40 · Lv4 +50 (speed +30 at every level).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Aisha.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Aisha_Perk.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Aisha.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "e775172a23364813bc17706c05e38791",
+          "Title": "ธิดา (Tida) — นางรำ",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 3 · ความชำนาญ 2 · Cost 6\n\nเพิร์คประจำตัว — จรดนิ้ว: มาร์กของ 1 ชิ้นพร้อมแสดงออร่า เร่งแถบความคืบหน้า 50% ลำดับเป้าหมาย: ของในระยะ 5 ม. → กล่องพิธีที่ยังไม่เปิด → กล่องอุปกรณ์ที่ยังไม่เปิด เมื่อพิธีครบ 3 ครั้ง จะนำทางไปประตูนิวรณ์ คูลดาวน์ 20 วินาที\n\nเครื่องราง — หัวนะโม: ข้าวสารเสกตกพื้นทำดาเมจต่อเนื่องในระยะ Lv1 3/วิ 5 ม. · Lv2 4/วิ 6 ม. · Lv3 5/วิ 7 ม. · Lv4 5/วิ 10 ม.",
+          "TitleEn": "Tida — Traditional Dancer",
+          "BodyEn": "Stats: HP 2 · Stamina 3 · Skill 2 · Cost 6\n\nSignature perk — Finger Touch: marks one object and shows its aura, speeding up its progress bar by 50%. Target priority: objects within 5 m → unopened ritual boxes → unopened equipment boxes. After 3 rituals it guides you to the Nivarana gate. Cooldown 20 seconds.\n\nRelic — Namo Head: blessed rice that lands on the ground deals continuous damage in range. Lv1 3/s, 5 m · Lv2 4/s, 6 m · Lv3 5/s, 7 m · Lv4 5/s, 10 m.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Tida.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Tida_perk.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Tida.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "b2688572c87041dfb4810dad7916c6d5",
+          "Title": "ติมทวิชาติ (Tim Awake)",
+          "Body": "ค่าสถานะ: HP 3 · Stamina 2 · ความชำนาญ 3 · Cost 5\n\nสกิล — มีดปลุกเสก: กด R เมื่อพร้อมเพื่อเรียกมีด ตีระยะใกล้ 15 ดาเมจ ขว้างเล็ง 20 ดาเมจ ผู้คุมมึน 2 วินาที ทิ้งมีดให้คนอื่นไม่ได้\n\nพาสซีฟ — พระขรรค์เหล็กน้ำพี้: ดื่มเครื่องดื่มแล้วการโจมตีครั้งถัดไปแรงขึ้นและฟื้น Stamina 30 โบนัส Lv1 +5 · Lv2 +10 · Lv3 +15 · Lv4 +20",
+          "TitleEn": "Tim Awake",
+          "BodyEn": "Stats: HP 3 · Stamina 2 · Skill 3 · Cost 5\n\nSkill — Consecrated Knife: press R when ready to summon the knife. Melee hit 15 damage, aimed throw 20 damage, 2 second Warden stun. The knife cannot be dropped for others.\n\nPassive — Phra Khan Iron Nam Phi: after drinking a drink your next attack is stronger and you recover 30 Stamina. Bonus Lv1 +5 · Lv2 +10 · Lv3 +15 · Lv4 +20.",
+          "Images": []
+        },
+        {
+          "Id": "422df0458a644815ab4faee5e6fdf48b",
+          "Title": "ซิโก้ (Zico) — นักมวย",
+          "Body": "ค่าสถานะ: HP 4 · Stamina 1 · ความชำนาญ 1 · Cost 5\n\nสกิล — แม่ไม้มวยไทย: ดื่มเครื่องดื่ม ได้ 1 แต้มสกิล เข็มฉีดยา ได้ 3 แต้ม มี 3 เลเวล\n• Lv1 ฟันศอก 40 ดาเมจ\n• Lv2 เข่าลอย 40 ดาเมจ + มึน 1.5 วิ\n• Lv3 จระเข้ฟาดหาง 40 ดาเมจ ทะลุเกราะ + มึน 1.5 วิ\n\nเครื่องราง — สร้อยไม้กางเขน: เครื่องดื่มฟื้น HP และ Stamina 40 (ไม่เพิ่มความเร็ว) ทำงานเมื่อ HP ต่ำกว่า 50% ฟื้น HP Lv1 12 · Lv2 14 · Lv3 16 · Lv4 20",
+          "TitleEn": "Zico — Boxer",
+          "BodyEn": "Stats: HP 4 · Stamina 1 · Skill 1 · Cost 5\n\nSkill — Muay Thai Arts: drinking a drink gives 1 skill point, a syringe gives 3. There are 3 levels.\n• Lv1 Elbow strike, 40 damage\n• Lv2 Flying knee, 40 damage + 1.5 s stun\n• Lv3 Crocodile tail swipe, 40 damage, ignores armor + 1.5 s stun\n\nRelic — Cross Necklace: drinks also restore HP and 40 Stamina (no speed bonus). Works when HP is below 50%. HP recovery Lv1 12 · Lv2 14 · Lv3 16 · Lv4 20.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Zico.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Zico_perk512.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Relic_Zico.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "e92c967c3b8d47378b23a50675e959f6",
+          "Title": "สตีเฟน (Stephen) — นักวิทยาศาสตร์",
+          "Body": "ค่าสถานะ: HP 2 · Stamina 2 · ความชำนาญ 2 · Cost 5\n\nสกิล — ผสมสาร: เก็บของ 4 ชิ้นทีละชิ้น แล้วผสม 8 วินาที (เดินได้ วิ่งไม่ได้) ได้ยาขว้างสร้างหมอกฟื้นฟู รัศมี 2 ม. ฟื้น 5 HP/วินาที นาน 5 วินาที เพิ่ม Bloodlust ให้ผู้คุมในหมอก +0.5/วินาที คูลดาวน์ 80 วินาที\nวัตถุดิบ: อาวุธ +1 วิ ระยะเวลาหมอก · ยา +3 การฟื้น · กับดัก +1 ม. รัศมี\nในโหมดตัดนิวรณ์ ยาฟื้นเฉพาะเพื่อนร่วมทีม แต่เพิ่ม Bloodlust ให้ผู้คุมทั้งสองฝั่ง\n\nเครื่องราง — ขวดแม่มด: ลดเวลาใช้ไอเทมฟื้นฟู Lv1 0.5 · Lv2 1 · Lv3 1.5 · Lv4 2 วินาที",
+          "TitleEn": "Stephen — Scientist",
+          "BodyEn": "Stats: HP 2 · Stamina 2 · Skill 2 · Cost 5\n\nSkill — Mix Compound: pick up 4 items one by one, then mix for 8 seconds (you can walk but not run) to get a throwable potion that creates a healing mist, 2 m radius, healing 5 HP/second for 5 seconds, and adds +0.5/second Bloodlust to Wardens inside the mist. Cooldown 80 seconds.\nIngredients: weapon +1 s mist duration · medicine +3 healing · trap +1 m radius.\nIn Cut Nivarana mode the potion only heals teammates, but adds Bloodlust to Wardens on both sides.\n\nRelic — Witch's Bottle: reduces the time to use recovery items. Lv1 0.5 · Lv2 1 · Lv3 1.5 · Lv4 2 seconds.",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "41f29b3622f2461587616073812ae743",
+      "Title": "ผู้คุม (Wardens)",
+      "TitleEn": "Wardens",
+      "Entries": [
+        {
+          "Id": "ab61d6d74cd94f789466c1bc05383f14",
+          "Title": "เบล (Belle) — นักศึกษา",
+          "Body": "ค่าสถานะ: พลัง 2 · ความเร็ว 3 · Cost 5\n\n• ประตูเลือด: วาร์ปไปหาผู้มาเยือน 1 คน (เล็งไปทางเป้าหมาย) คูลดาวน์ 90 วิ\n• รอยเลือด: มาตรกระหายเลือดไม่ลดแม้ไม่มีผู้มาเยือนในระยะ และสร้างรอยเลือดไปหาผู้มาเยือนในระยะ 20 ม. คูลดาวน์ 20 วิ\n• กระหายเลือด (พาสซีฟ): มาตรกระหายเลือดเต็มช้าลง 0.5 วินาที\n\nคำสาป — ตุ๊กตาทำเสน่ห์: ได้ช่องกระหายเลือด Lv1 +1 (90 วิ) · Lv2 +2 (75 วิ) · Lv3 +3 (60 วิ) · Lv4 +4 (45 วิ)",
+          "TitleEn": "Belle — Student",
+          "BodyEn": "Stats: Power 2 · Speed 3 · Cost 5\n\n• Blood Gate: warp to one Visitor (aim toward the target). Cooldown 90 s.\n• Blood Trail: the bloodlust meter does not drop even with no Visitor in range, and creates a blood trail toward Visitors within 20 m. Cooldown 20 s.\n• Bloodlust (passive): the bloodlust meter fills 0.5 seconds slower.\n\nCurse — Charm Doll: grants bloodlust slots. Lv1 +1 (90 s) · Lv2 +2 (75 s) · Lv3 +3 (60 s) · Lv4 +4 (45 s).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/0/8hVEq03bV/CurseRelic/Icon_Curse_Belle.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "e332ed692f9d4841ae30164727a79024",
+          "Title": "คนคุก (Prisoner)",
+          "Body": "ค่าสถานะ: พลัง 4 · ความเร็ว 1 · Cost 6\n\n• Prisoner Chain: ปล่อยโซ่ไปข้างหน้า ถ้าโดนจะดึงเป้าหมายเข้ามา คูลดาวน์ 25 วิ\n• Tremor Smash: กดโจมตีค้างเพื่อขยายระยะและสร้างคลื่นกระแทกทำให้มึน 3 ระดับ 0.5 / 1 / 1.4 วินาที\n• Charge: พุ่งไปข้างหน้าด้วยความเร็วสูง ชนผู้มาเยือน 30 ดาเมจ คูลดาวน์ 20 วิ\n\nคำสาป — ตะปูตอกโลง (Coffin Nail): ปล่อยคลื่นไปข้างหน้า 8 ม. ทำให้มึน Lv1 1 วิ (120 วิ) · Lv2 1.5 วิ (105) · Lv3 2 วิ (90) · Lv4 2.5 วิ (75)",
+          "TitleEn": "Prisoner",
+          "BodyEn": "Stats: Power 4 · Speed 1 · Cost 6\n\n• Prisoner Chain: fires a chain forward; if it hits it pulls the target in. Cooldown 25 s.\n• Tremor Smash: hold attack to extend the range and create a shockwave with 3 stun levels: 0.5 / 1 / 1.4 seconds.\n• Charge: dash forward at high speed, hitting a Visitor for 30 damage. Cooldown 20 s.\n\nCurse — Coffin Nail: sends a wave 8 m forward that stuns. Lv1 1 s (120 s) · Lv2 1.5 s (105) · Lv3 2 s (90) · Lv4 2.5 s (75).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Prisoner.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Perk_PrisonerChain.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Perk_TremorSmash.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Perk_Charge.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_Prisoner.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "225a7b9e56b04045b5decaaa343c2f2b",
+          "Title": "พราย (Nymph / พรายน้ำ)",
+          "Body": "ค่าสถานะ: พลัง 3 · ความเร็ว 1 · Cost 5\n\n• เปลี่ยนโหมด: เปลี่ยนการโจมตีเป็นระยะประชิด ความเร็ว +30 และสร้างแอ่งน้ำที่เปิดเผยผู้มาเยือนที่เหยียบ คูลดาวน์ 45 วิ\n• สัมผัสแห่งน้ำ (พาสซีฟ): ลูกน้ำไม่ทำดาเมจจนกว่าจะดีดนิ้ว ผู้มาเยือนที่เปียกถูกแสดงออร่า 3 วิ\n• ดีดนิ้ว: ทำให้เปียกและทำดาเมจ 24 ต่อลูกน้ำ ลูกน้ำติดตัว 7 วิ และอยู่บนพื้น 30 วิ เข้าวาร์ปจะลบลูกน้ำทั้งหมด คูลดาวน์ 10 วิ\n\nคำสาป — ซากนางเงือกต้องสาป: ยิงลูกน้ำทำให้ช้า Lv1 −10% (90 วิ) · Lv2 −15% (80) · Lv3 −20% (70) · Lv4 −25% (60)",
+          "TitleEn": "Nymph (water spirit)",
+          "BodyEn": "Stats: Power 3 · Speed 1 · Cost 5\n\n• Change Mode: switches the attack to close range, +30 speed, and creates water puddles that reveal Visitors who step on them. Cooldown 45 s.\n• Touch of Water (passive): water orbs do no damage until you snap your fingers. Wet Visitors have their aura shown for 3 s.\n• Snap: makes targets wet and deals 24 damage per orb. Orbs stay on a target for 7 s and on the ground for 30 s. Entering a warp removes all orbs. Cooldown 10 s.\n\nCurse — Cursed Mermaid Corpse: fires water orbs that slow. Lv1 −10% (90 s) · Lv2 −15% (80) · Lv3 −20% (70) · Lv4 −25% (60).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Nymph.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/perk/Perk_PhaseShift.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_Aqua_Touch.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_Snap.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_Nymph.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "1a0931e354b048c9ace8b428d44c7ce8",
+          "Title": "ฮาร์ทร็อคเกอร์ (Heartrocker) — เกมเมอร์",
+          "Body": "ค่าสถานะ: พลัง 3 · ความเร็ว 3 · Cost 6\n\n• เสียงกรีดร้อง (Scream): ปล่อยคลื่นเสียง 13 ม. ไปข้างหน้า ผู้มาเยือนที่โดนใช้ไอเทมไม่ได้ 10 วิ และช้าลง (ค่อย ๆ กลับมา) ผู้ที่ถูกมาร์กโดนดาเมจเพิ่ม 15 คูลดาวน์ 30 วิ\n• เสียงสะเทือน (Echo Noise): ทำลายวัตถุในฉากสร้างคลื่นรัศมี 13 ม. ผู้มาเยือนโดนมาร์กและเห็นออร่า 10 วิ (ในโหมดตัดนิวรณ์ จะเห็นออร่าผู้คุมอีกฝั่งแทน)\n• คลื่นสะท้อน (Sonic Wave): ความเร็วตัวเอง −40% และได้ยินผู้มาเยือน คูลดาวน์ 10 วิหลังปิด\n\nคำสาป — ผ้าห่อศพคนตายโหง: ปิดการใช้ไอเทม/สกิล/แถบความคืบหน้าของผู้มาเยือนทั้งหมด Lv1 5 วิ (120) · Lv2 6 วิ (105) · Lv3 7 วิ (90) · Lv4 8 วิ (75)",
+          "TitleEn": "Heartrocker — Gamer",
+          "BodyEn": "Stats: Power 3 · Speed 3 · Cost 6\n\n• Scream: releases a 13 m sound wave forward. Hit Visitors cannot use items for 10 s and are slowed (recovering gradually). Marked targets take an extra 15 damage. Cooldown 30 s.\n• Echo Noise: destroys scene objects, creating a 13 m radius wave. Visitors are marked and their aura shown for 10 s (in Cut Nivarana mode you see the opposing Warden's aura instead).\n• Sonic Wave: your own speed −40% and you can hear Visitors. Cooldown 10 s after turning off.\n\nCurse — Shroud of the Violently Dead: disables all Visitors' items/skills/progress bars. Lv1 5 s (120) · Lv2 6 s (105) · Lv3 7 s (90) · Lv4 8 s (75).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/HRK.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_Scream.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_EchoNoise.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_Sonic_Wave.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_HRK.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "1c08b3011fb44ab49e28565e47e8a888",
+          "Title": "นิลกาฬ (Nylcan) — มนุษย์หมาป่า",
+          "Body": "ค่าสถานะ: พลัง 2 · ความเร็ว 2 · Cost 6\n\n• กรงเล็บอสูรกาย: ย่อเตรียมพุ่ง ระยะสูงสุด 8 ม. (โหมดล่า 10 ม.) ดาเมจ 30 และทำลายวัตถุได้ คูลดาวน์ 20 วิ\n• สัมผัสหมาป่า (พาสซีฟ): ผู้มาเยือนทิ้งกลิ่น 20 วิ เก็บกลิ่นเห็นตำแหน่งล่าสุด 3 ครั้ง กลิ่นเกิดเฉพาะตอนโต้ตอบกับวัตถุ\n• โหมดไล่ล่า: หอน ความเร็ว +50 นาน 20 วิ เพิร์คไม่ติดคูลดาวน์ในช่วงนี้ หยุดเมื่อโจมตีสำเร็จ คูลดาวน์ 20 วิ\n\nคำสาป — รูปปั้นหินรูปสุนัข: โจมตีครั้งถัดไปยืดเวลาเข็มฉีดยาของผู้มาเยือนและทิ้งรอยเลือด ยืด Lv1 +2 · Lv2 +3 · Lv3 +4 · Lv4 +5 วิ (คูลดาวน์ 60/50/40/30)",
+          "TitleEn": "Nylcan — Werewolf",
+          "BodyEn": "Stats: Power 2 · Speed 2 · Cost 6\n\n• Monster Claw: crouch to prepare a lunge, max range 8 m (hunt mode 10 m), 30 damage, and it destroys objects. Cooldown 20 s.\n• Wolf Sense (passive): Visitors leave scents for 20 s. Collecting scents shows the last 3 positions. Scents only appear when interacting with objects.\n• Hunt Mode: howl for +50 speed for 20 s. Perks do not go on cooldown during this time. It ends on a successful attack. Cooldown 20 s.\n\nCurse — Stone Dog Statue: your next attack extends the Visitor's syringe time and leaves a blood trail. Extension Lv1 +2 · Lv2 +3 · Lv3 +4 · Lv4 +5 s (cooldown 60/50/40/30).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Nylcan.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_BeastClaw.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_WolfSense.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_HuntMode.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_Nylcan.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "d107edf0458c4c0587d81fdf6c568f4b",
+          "Title": "เดอะ ริกเกอร์ (The Rigger / Edison Bond)",
+          "Body": "ค่าสถานะ: พลัง 2 · ความเร็ว 2 · Cost 5\n\n• ฉับ ฉับ: แทงกรรไกรไปข้างหน้า 28 ดาเมจ ใช้พลังงาน 3/วินาที\n• น้ำหอม: ยิงระเบิดน้ำหอม ผู้มาเยือนช้า 80 หน่วย และเห็นออร่า 5 วิ ฟุ้งนาน 4 วิ ใช้พลังงาน 5\n• โอบกอด: ปล่อยแขนกล ถ้าโดนกำแพง/ผู้มาเยือนจะดึงตัวเองเข้าไป ใช้พลังงาน 5\n• มื้อเย็น: พลังงานไม่ลดนาน 15 วิ คูลดาวน์ 20 วิหลังหมด\n• สวิตซ์: สลับอาวุธ\n\nคำสาป — หุ่นเชิดต้องสาป: ทำลายไอเทม 1 ชิ้นและได้ 1 ช่องกระหายเลือด ต้องกดค้าง Lv1 3 วิ (60) · Lv2 2.5 วิ (50) · Lv3 2 วิ (40) · Lv4 1.5 วิ (30)",
+          "TitleEn": "The Rigger / Edison Bond",
+          "BodyEn": "Stats: Power 2 · Speed 2 · Cost 5\n\n• Snip Snip: stabs the scissors forward for 28 damage, costs 3 energy/second.\n• Perfume: fires a perfume bomb. Visitors are slowed by 80 units and see their aura for 5 s. The cloud lasts 4 s. Costs 5 energy.\n• Embrace: fires a mechanical arm; if it hits a wall/Visitor it pulls you toward it. Costs 5 energy.\n• Dinner: energy does not drain for 15 s. Cooldown 20 s after it ends.\n• Switch: swaps weapon.\n\nCurse — Cursed Puppet: destroys 1 item and gives 1 bloodlust slot. You must hold the button. Lv1 3 s (60) · Lv2 2.5 s (50) · Lv3 2 s (40) · Lv4 1.5 s (30).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/TheRigger.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/0/8hVEq03bV/Skill/Perk_Perfume.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/0/8hVEq03bV/Skill/Perk_Embrace.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "bab4fa9ba51f4f8586a1e82094448e2b",
+          "Title": "จัน (Chan) — เพชรฆาตตาบอด",
+          "Body": "ค่าสถานะ: พลัง 4 · ความเร็ว 1 · Cost 5\n\n• ลงดาบ (Hit Around): ฟันไปข้างหน้า 30 ดาเมจ ถ้าฆ่าได้นับทันทีโดยไม่ต้องกด E ใช้ร่วมสกิลอื่นได้ คูลดาวน์ 15 วิ\n• โทสะ (Madhead): ได้ Stamina วิ่ง 3 แถบ การโจมตีเปลี่ยนเป็นพุ่งไปข้างหน้า ความเร็ว +120 ตีโดนแล้วแถบที่ใช้หมด\n• โสตทัศน (พาสซีฟ): จันตาบอด ระยะมองเห็นสั้น แต่ได้ยินวงเสียงจากการกระทำของผู้มาเยือน (ตกจากที่สูง ขว้างของ วิ่ง ออกจากตู้ เดิน) การย่องไม่มีเสียง การโจมตีปกติขยายระยะมองชั่วคราว\n\nคำสาป — เหรียญปากผี: ส่งคลื่นเสียง 30 ม. ทุก 3 วิ ผู้มาเยือนที่โดนเห็นออร่า 2 วิ Lv1 นาน 12 วิ (120) · Lv2 18 วิ (105) · Lv3 24 วิ (90) · Lv4 30 วิ (75)",
+          "TitleEn": "Chan — Blind Executioner",
+          "BodyEn": "Stats: Power 4 · Speed 1 · Cost 5\n\n• Hit Around: slashes forward for 30 damage. A kill counts immediately without pressing E, and it can be combined with other skills. Cooldown 15 s.\n• Madhead: gives 3 sprint Stamina bars. Attacks become forward dashes with +120 speed; a bar is used up on each hit.\n• Sound Circle (passive): Chan is blind with a short sight range but hears sound circles from Visitors' actions (falling from heights, throwing items, running, leaving lockers, walking). Sneaking makes no sound. Normal attacks temporarily extend the sight range.\n\nCurse — Ghost-Mouth Coin: sends a 30 m sound wave every 3 s. Hit Visitors see their aura for 2 s. Lv1 12 s (120) · Lv2 18 s (105) · Lv3 24 s (90) · Lv4 30 s (75).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Chan.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Chan_perk_Hitaround.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Chan_perk_Madhead.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Chan_perk_Soundcircle.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_Chan.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "5cb633f831884f24a0548ec8d0c43814",
+          "Title": "ยายคำ (Granny Kham) — ผู้กลืนกินอวิชชา",
+          "Body": "ค่าสถานะ: พลัง 2 · ความเร็ว 4 · Cost 6\n\n• กลืนกินอวิชชา (พาสซีฟ): กินของบนพื้นได้สูงสุด 3 ชิ้น อาวุธ +2 พลัง/ชิ้น · กับดัก โล่อมตะ 3 วิ/ชิ้น · เครื่องดื่มและยา ความเร็ว +30/ชิ้น ผลนาน 35 วิ แล้วคูลดาวน์ 5 วิ\n• พุ่งตัว (Dash): พุ่งไปข้างหน้า โจมตีระหว่างพุ่งได้ คูลดาวน์ 15 วิ ใช้ติดกัน 2 ครั้ง\n• ย่อตัว: กด Ctrl ซ้ายเพื่อลอดช่องกำแพง ลดเสียงแจ้งเตือน\n\nคำสาป — ยาสั่ง: ใช้แล้วได้สถานะ \"นักล่า\" 30 วิ (เวลาสะสมกระหายเลือดเร็วขึ้น 0.5 วิ/ช่อง ทำลายวัตถุเร็วขึ้น 20% ลุกจากการตกเร็วขึ้น 1 วิ) คูลดาวน์หลังหมด 90/80/70/60 วิ ตามเลเวล",
+          "TitleEn": "Granny Kham — Devourer of Ignorance",
+          "BodyEn": "Stats: Power 2 · Speed 4 · Cost 6\n\n• Devour Ignorance (passive): eats up to 3 items from the ground. Weapon +2 power each · trap: 3 s immortality shield each · drink and medicine: +30 speed each. The effect lasts 35 s, followed by a 5 s cooldown.\n• Dash: dash forward and attack during the dash. Cooldown 15 s, can be used twice in a row.\n• Crouch: hold Left Ctrl to slip through wall gaps and reduce alert sounds.\n\nCurse — Command Potion: grants the \"Hunter\" status for 30 s (bloodlust time builds 0.5 s/slot faster, destroys objects 20% faster, recovers from falls 1 s faster). Cooldown after it ends 90/80/70/60 s by level.",
+          "Images": []
+        },
+        {
+          "Id": "dbf8245b4ba2403ab1366d013fad13f0",
+          "Title": "ราตรี (Ratri) — นางรำ",
+          "Body": "ค่าสถานะ: พลัง 1 · Cost 5\n\n• ประทับมือ (Handprint): บีบคอผู้มาเยือน 1 คน 20 ดาเมจแรก และ 3/วินาทีต่อมา คูลดาวน์ 25 วิ ทำงานทันทีหลังพังตู้ที่มีผู้มาเยือนอยู่\n• วางตัว (Posing): สร้างตุ๊กตานางรำได้ถึง 7 ตัวใน 1 วินาที และเทเลพอร์ตระหว่างตุ๊กตา ถูกบังคับออกเมื่อใช้ Blink/ประทับมือ หรืออยู่ในตุ๊กตา 5 วิ ตุ๊กตาพังเมื่อโดนอาวุธ 2 ครั้ง หรือสวด 6 วิ\n• พริบตา (Blink): ความเร็วลดเหลือ 300 แต่ได้แถบ Stamina ไว้พุ่ง กระหายเลือดไม่กระทบความเร็ว แต่ฟื้น Stamina เร็วขึ้น\n\nคำสาป — สีผึ้งไสยดำ: เข้าโหมดล่องหน Lv1 12 วิ (60) · Lv2 18 วิ (50) · Lv3 24 วิ (40) · Lv4 30 วิ (30)",
+          "TitleEn": "Ratri — Traditional Dancer",
+          "BodyEn": "Stats: Power 1 · Cost 5\n\n• Handprint: chokes one Visitor for 20 initial damage and then 3/second. Cooldown 25 s. It triggers immediately after breaking a locker that has a Visitor in it.\n• Posing: creates up to 7 dancer dolls within 1 second and teleports between them. You are forced out when using Blink/Handprint or after 5 s inside a doll. A doll breaks after being hit by weapons 2 times or after being prayed on for 6 s.\n• Blink: speed drops to 300 but you get a Stamina bar to dash. Bloodlust does not affect speed, but Stamina regenerates faster.\n\nCurse — Black Magic Beeswax: enter invisibility mode. Lv1 12 s (60) · Lv2 18 s (50) · Lv3 24 s (40) · Lv4 30 s (30).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Ratri.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Ratri_Active_perk_2.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Ratri_Active_perk.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Ratri_Shift_perk.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_Ratri.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "ea17210212d742c5946f368a123d528f",
+          "Title": "คามิโกะ (Kamiko)",
+          "Body": "ค่าสถานะ: พลัง 2 · ความเร็ว 3 · Cost 5\n\n• Kami no Torappu: วางกับดักที่ประตู จุดยันต์ หรือรอยทะลุกำแพง ใช้เวลาวาง 1.5 วิ ผู้เล่นฝั่งตรงข้ามเหยียบจะโดน 15 ดาเมจ ถูกตรึง 5 วิ และเห็นออร่า พกได้ 3 อัน เติม 1 อันทุก 20 วิ ฝ่ายตรงข้ามทำลายได้ใน 5 วิ\n• Fuin (พาสซีฟ): ใช้เส้นผมปิดวาร์ปและหลุม 15 วิ คูลดาวน์ 30 วิ\n• Juso (Shift): ทำลายแท่นพิธีจะลดความคืบหน้า 0.5% ต่อวินาที\n\nคำสาป — ผมศพ: ล่องหน 20 วิ (ทำอย่างอื่นนอกจากเดิน หรือโดนโจมตี จะหลุดทันที) ความเร็ว Lv1 575 · Lv2 600 · Lv3 625 · Lv4 650 คูลดาวน์ 60/50/40/30 วิ",
+          "TitleEn": "Kamiko",
+          "BodyEn": "Stats: Power 2 · Speed 3 · Cost 5\n\n• Kami no Torappu: place a trap on a door, a lit talisman or a wall breach. Placing takes 1.5 s. An opposing player who steps on it takes 15 damage, is pinned for 5 s and has their aura shown. You can carry 3, and 1 is refilled every 20 s. The opposition can destroy it within 5 s.\n• Fuin (passive): uses hair strands to seal warps and holes for 15 s. Cooldown 30 s.\n• Juso (Shift): destroying a ritual altar reduces its progress by 0.5% per second.\n\nCurse — Corpse Hair: invisible for 20 s (doing anything other than walking, or taking an attack, breaks it immediately). Speed Lv1 575 · Lv2 600 · Lv3 625 · Lv4 650. Cooldown 60/50/40/30 s.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Kamiko.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_Kamiko_R.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_Kamiko_Passive.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Perk_Kamiko_Shift03.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_Kamiko.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "b0f4286108de457f95e1ce8729f9566f",
+          "Title": "สมิงดำ (Saming Dum)",
+          "Body": "ค่าสถานะ: พลัง 2 · ความเร็ว 4 · Cost 6\n\n• แปลงกาย: กลายเป็นผู้มาเยือนใน 2 วิ และล่องหน กลับร่างเมื่อโจมตีหรือผ่านสายสิญจน์ ร่างยืมโดนผู้มาเยือนตีได้ คูลดาวน์ 5 วิ\n• จำแลง (พาสซีฟ): แปลงเป็นวัตถุที่เล็ง 30 วิ และล่องหน กด Ctrl ซ้ายหมุนกล้อง คูลดาวน์ 20 วิ\n• บังตา: สาปไอเทมบนพื้น ผู้มาเยือนที่เก็บจะติดสถานะบังตา (คนอื่นเห็นเป็นสมิง) และโดนดาเมจตามชนิดไอเทม สายสิญจน์ยกเลิกได้ ตอนล่องหนการโจมตีครั้งถัดไปพุ่ง 5 ม. 30 พลัง\n\nคำสาป — เขี้ยวเสือกลวง: สร้างร่างหลอกเดินไปข้างหน้า 5 ม. ผู้ที่โจมตีร่างหลอกโดน 10 ดาเมจ และเห็นออร่า Lv1 10 วิ (60) · Lv2 15 วิ (50) · Lv3 20 วิ (40) · Lv4 25 วิ (30)",
+          "TitleEn": "Saming Dum",
+          "BodyEn": "Stats: Power 2 · Speed 4 · Cost 6\n\n• Shapeshift: becomes a Visitor within 2 s and turns invisible. It returns to normal form when attacking or crossing a sacred thread. The borrowed form can be hit by Visitors. Cooldown 5 s.\n• Disguise (passive): transforms into the object you aim at for 30 s and becomes invisible. Press Left Ctrl to rotate the camera. Cooldown 20 s.\n• Blind the Eye: curses an item on the ground. A Visitor who picks it up gets the blinded status (others see them as Saming) and takes damage depending on the item type. A sacred thread can cancel it. While invisible, your next attack lunges 5 m for 30 power.\n\nCurse — Hollow Tiger Fang: creates a decoy that walks 5 m forward. Anyone attacking the decoy takes 10 damage and has their aura shown. Lv1 10 s (60) · Lv2 15 s (50) · Lv3 20 s (40) · Lv4 25 s (30).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Saming.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Saming_Perk_R.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Saming_Perk_Passive.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/Skill/Saming_Perk_Shift.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_SamingDum.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "52ab2d6cb39f44dbbd6d85e08a6bad1e",
+          "Title": "เวโรน่า (Verona) — ผีดูดเลือด",
+          "Body": "ค่าสถานะ: พลัง 2 · ความเร็ว 2 · Cost 6\n\n• เนตรโลหิต (พาสซีฟ): ผู้มาเยือนที่โดนตีทิ้งแอ่งเลือดทุก 10 วิ (สูงสุด 3) เก็บแล้วได้ขวดเลือด 10 ขวดฟื้น 1/วินาที ผู้มาเยือนที่ HP ≤ 50% ในระยะ 20 ม. ถูกเปิดเผยตำแหน่ง 3 วิ และซ้ำทุก 10 วิ\n• ดาบสีชาด (Shift): ต้องมีขวดเลือดเต็ม ระยะตีปกติ +2 ม. กดโจมตีค้างยิงคลื่นดาบ 30 ดาเมจ ฆ่าด้วยคลื่นนับทันที\n• บริวาร (R): เรียกฝูงค้างคาวได้ 3 ฝูง ทำงานได้ 30 วิ เติม 15 วิ เทเลพอร์ตไปหาค้างคาวได้ ผู้มาเยือนใน 10 ม. ทำให้ค้างคาวเหลือง ใน 5 ม. เห็นออร่า\n\nคำสาป — ขวดเลือดโบราณ: ยิงก้อนเลือด 4 ม. Lv1 2 ก้อน (60) · Lv2 3 (50) · Lv3 4 (40) · Lv4 5 (40)",
+          "TitleEn": "Verona — Vampire",
+          "BodyEn": "Stats: Power 2 · Speed 2 · Cost 6\n\n• Blood Eyes (passive): hit Visitors leave blood puddles every 10 s (max 3). Collecting one gives 10 blood vials that heal 1/second. Visitors with HP ≤ 50% within 20 m are revealed for 3 s, repeating every 10 s.\n• Crimson Sword (Shift): requires full blood vials. Normal attack range +2 m. Hold attack to fire a sword wave for 30 damage; kills by sword wave count immediately.\n• Minions (R): summons up to 3 bat swarms, active for 30 s, refilled over 15 s. You can teleport to a bat swarm. Visitors within 10 m turn the bats yellow, and within 5 m their aura is shown.\n\nCurse — Ancient Blood Vial: fires blood clots over 4 m. Lv1 2 clots (60) · Lv2 3 (50) · Lv3 4 (40) · Lv4 5 (40).",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Verona.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/perkwarden/Perk_Passive.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/perkwarden/Perk_Shift.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/perkwarden/Perk_R.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/perkwarden/Icon_Curse_Verona.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "4687e31a9cf04d7c9806d33d0703ffdf",
+          "Title": "ครอบครัวกริม (Grim Family)",
+          "Body": "ผู้คุมแบบสามตัว: โมโม (กระต่าย) ไมค์ (กวาง) บิลลี่ (แกะ)\nควบคุม: มือซ้ายใช้สกิลตัวซ้าย มือขวาใช้สกิลตัวขวา กด Ctrl เพื่อสลับตัวขวา วนโมโม → ไมค์ → บิลลี่\n\n• โมโม: HP 40 พลัง 26 — เคลื่อนไปจุดที่ตั้ง ถ้าเห็นหรือได้ยินผู้มาเยือนใน 8 ม. จะไล่และเปิดออร่า 60 วิ กลับร่างเมื่อตีโดนหรือ HP หมด (หัวหน้า: ความเร็ว +20)\n• ไมค์: HP 10 — ตั้งทิศให้กวางซุ่ม ผู้มาเยือนที่ผ่านโดน 30 ดาเมจ (หัวหน้า: พลัง +2)\n• บิลลี่: HP 40 — วาร์ปไปทำลายวัตถุที่กำหนด (หัวหน้า: ทำลายวัตถุเร็วขึ้น 20%)\n\nคำสาป — ตุ๊กตาน้องหมา: ลดคูลดาวน์สกิลที่เหลือลง 40% ทันที แล้วเข้าคูลดาวน์ของเครื่องราง Lv1 90 วิ · Lv2 75 · Lv3 60 · Lv4 45",
+          "TitleEn": "Grim Family",
+          "BodyEn": "A three-in-one Warden: Momo (rabbit), Mike (deer), Billy (sheep).\nControls: the left hand uses the left character's skill, the right hand uses the right character's skill. Press Ctrl to swap the right character, cycling Momo → Mike → Billy.\n\n• Momo: HP 40, power 26 — moves to a set point. If it sees or hears a Visitor within 8 m it chases and shows their aura for 60 s. It turns back after hitting or when its HP runs out (leader: speed +20).\n• Mike: HP 10 — sets a direction and the deer lies in ambush. A Visitor passing by takes 30 damage (leader: power +2).\n• Billy: HP 40 — warps to destroy a designated object (leader: destroys objects 20% faster).\n\nCurse — Puppy Doll: instantly reduces the remaining skill cooldowns by 40%, then the relic goes on cooldown. Lv1 90 s · Lv2 75 · Lv3 60 · Lv4 45.",
+          "Images": [
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/GrimFamily_Default_01.png?v=202305101549",
+            "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/CurseRelic/Icon_Curse_Grimm_Family_1.png?v=202305101549"
+          ]
+        },
+        {
+          "Id": "1428e10ba1b14c8cb0b0cb5698d650c1",
+          "Title": "ชาล็อต (Charlotte) — แม่มด",
+          "Body": "ค่าสถานะ: พลัง 1 · ความเร็ว 4 · Cost 6\n\n• อาร์เคนัม (Arcanum): ดึงไพ่ 13 ใบ ความเร็วลด 200 หน่วย 3 วิ คูลดาวน์ 20 วิ\n• บูลซ์อาย (Bullseye): เปลี่ยนเป็นโจมตีระยะไกล ขว้างไพ่ทีละ 2 ใบ ใบละ 7 ดาเมจ ใบสุดท้าย 30 ดาเมจ\n• คำพยากรณ์ (Prophecy): กด Ctrl จั่วไพ่ทาโรต์ 2 ใน 5 ใบเก็บไว้ 1 ใบ กด Ctrl อีกครั้งเพื่อใช้ ไพ่ที่ไม่ใช้หายใน 10 วิ คูลดาวน์ 20 วิ\n   – Judgement: เพิ่มไพ่ 2 ใบทันที\n   – Death: ใบสุดท้าย +5 ดาเมจ นาน 10 วิ\n   – The High Priestess: เห็นออร่าผู้มาเยือนที่ใกล้สุด 10 วิ\n   – The Moon: หลบการโจมตีผู้มาเยือนทั้งหมด 10 วิ\n   – The Fool: ลุกจากการตกเร็วขึ้น 1 วิ นาน 10 วิ\n\nเครื่องรางต้องสาป: เล็งผู้มาเยือนที่ใกล้สุดใน 15 ม. ดูด Stamina 4/6/8/10 ต่อวินาที แปลงเป็นความกระหาย 20/40/60/80% คูลดาวน์ 90/75/60/45 วิ (Lv1–4)",
+          "TitleEn": "Charlotte — Witch",
+          "BodyEn": "Stats: Power 1 · Speed 4 · Cost 6\n\n• Arcanum: draws 13 cards. Speed drops by 200 units for 3 s. Cooldown 20 s.\n• Bullseye: switches to ranged attacks, throwing 2 cards at a time, 7 damage per card, 30 damage for the last card.\n• Prophecy: press Ctrl to draw 2 of 5 tarot cards and keep 1. Press Ctrl again to use it. An unused card disappears within 10 s. Cooldown 20 s.\n   – Judgement: instantly adds 2 cards\n   – Death: last card +5 damage for 10 s\n   – The High Priestess: see the aura of the nearest Visitor for 10 s\n   – The Moon: dodge all Visitor attacks for 10 s\n   – The Fool: recover from falls 1 s faster for 10 s\n\nCursed relic: targets the nearest Visitor within 15 m, drains 4/6/8/10 Stamina per second and converts it into thirst of 20/40/60/80%. Cooldown 90/75/60/45 s (Lv1–4).",
+          "Images": [
+            "https://image.makewebcdn.com/makeweb/0/8hVEq03bV/DefaultData/Charlotte.png?v=202405291424",
+            "https://image.makewebcdn.com/makeweb/0/8hVEq03bV/DefaultData/Perk_Arcanum.png?v=202405291424",
+            "https://image.makewebcdn.com/makeweb/0/8hVEq03bV/DefaultData/Perk_Bullseye.png?v=202405291424",
+            "https://image.makewebcdn.com/makeweb/0/8hVEq03bV/DefaultData/Perk_Cartonomancie.png?v=202405291424",
+            "https://image.makewebcdn.com/makeweb/0/8hVEq03bV/DefaultData/Icon_Curse_Charlotte.png?v=202405291424"
+          ]
+        }
+      ]
+    },
+    {
+      "Id": "729c690e2ef448b6acef642c0e77d876",
+      "Title": "เพิร์คผู้มาเยือน",
+      "TitleEn": "Visitor perks",
+      "Entries": [
+        {
+          "Id": "dfa51e7753cb4d59a55c8515c39fbae7",
+          "Title": "ทนทาน (Durable)",
+          "Body": "ขณะสวดแท่นพิธีหรือเปิดหีบแล้วถูกโจมตี ความคืบหน้าไม่หาย คูลดาวน์ 60 วิ",
+          "TitleEn": "Durable",
+          "BodyEn": "If you are attacked while praying at an altar or opening a chest, the progress is not lost. Cooldown 60 s.",
+          "Images": []
+        },
+        {
+          "Id": "9c6c5756e9814118addca2a6f6e0d656",
+          "Title": "อะดรีนาลีน (Adrenaline)",
+          "Body": "หลังถูกโจมตี ความเร็ว +170 นาน 3 วิ คูลดาวน์ 45 วิ",
+          "TitleEn": "Adrenaline",
+          "BodyEn": "After being attacked, speed +170 for 3 s. Cooldown 45 s.",
+          "Images": []
+        },
+        {
+          "Id": "82e847f20d7c4daf887ea80f952fb242",
+          "Title": "ปิดประตูใส่ (Door Slam)",
+          "Body": "เปิดประตูหรือออกจากตู้ตอนผู้คุมอยู่ด้านหน้า ทำให้ผู้คุมมึน 2 วิ คูลดาวน์ 12 วิ",
+          "TitleEn": "Door Slam",
+          "BodyEn": "Opening a door or leaving a locker while the Warden is in front stuns the Warden for 2 s. Cooldown 12 s.",
+          "Images": []
+        },
+        {
+          "Id": "972e7d0d50cc4d69a9b6db686156b3d4",
+          "Title": "โฟกัส (Focus)",
+          "Body": "โอกาสสกิลเช็กสมบูรณ์แบบ (perfect) +40%",
+          "TitleEn": "Focus",
+          "BodyEn": "Perfect skill-check chance +40%.",
+          "Images": []
+        },
+        {
+          "Id": "3de9eaeafca144a9a967bc68b4363ed0",
+          "Title": "โชคดี (Lucky)",
+          "Body": "โอกาส 20% ที่ใช้อาวุธแล้วไม่ลดความทนทาน",
+          "TitleEn": "Lucky",
+          "BodyEn": "20% chance that using a weapon does not reduce its durability.",
+          "Images": []
+        },
+        {
+          "Id": "5449835680c8469b8554c98350b117bf",
+          "Title": "ตาเหยี่ยว (Hawkeye)",
+          "Body": "สกิลเช็กสมบูรณ์แบบแต่ละครั้งเพิ่มความคืบหน้า 1.5%",
+          "TitleEn": "Hawkeye",
+          "BodyEn": "Each perfect skill check adds 1.5% progress.",
+          "Images": []
+        },
+        {
+          "Id": "23c0a6ef76ff4a769a586b9e3f9a1ad6",
+          "Title": "กระโดดสุดเท่ (Superhero Landing)",
+          "Body": "หลังกระโดดจากที่สูง ลุกเร็วขึ้นและความเร็ว +50 นาน 3 วิ คูลดาวน์ 60 วิ",
+          "TitleEn": "Superhero Landing",
+          "BodyEn": "After jumping from a height you get up faster and gain +50 speed for 3 s. Cooldown 60 s.",
+          "Images": []
+        },
+        {
+          "Id": "9d2a67f101dd4c1a844f48f0afcf5e12",
+          "Title": "พักผ่อน (Rest)",
+          "Body": "ความเร็วเดิน +25",
+          "TitleEn": "Rest",
+          "BodyEn": "Walking speed +25.",
+          "Images": []
+        },
+        {
+          "Id": "62d86961d24c49f0b186e0afaf564dff",
+          "Title": "ผู้เชี่ยวชาญเชือก (Rope Specialist)",
+          "Body": "กับดักสายสิญจน์ใช้เวลา 2 วิ และไม่ต้องสกิลเช็ก",
+          "TitleEn": "Rope Specialist",
+          "BodyEn": "Sacred-thread traps take 2 s and need no skill check.",
+          "Images": []
+        },
+        {
+          "Id": "fbd0487de94043b69854d374ef7ec977",
+          "Title": "นักล่าสมบัติ (Treasure Hunter)",
+          "Body": "เปิดกล่องอุปกรณ์และกล่องพิธีเร็วขึ้น 2 วิ",
+          "TitleEn": "Treasure Hunter",
+          "BodyEn": "Opens equipment boxes and ritual boxes 2 s faster.",
+          "Images": []
+        },
+        {
+          "Id": "24d7bf7b22f5474bbef4383d703cd6cd",
+          "Title": "ปรมาจารย์สาร (Message Master)",
+          "Body": "ลดคูลดาวน์สกิลเรียก 25%",
+          "TitleEn": "Message Master",
+          "BodyEn": "Reduces the cooldown of summoning skills by 25%.",
+          "Images": []
+        },
+        {
+          "Id": "644d8ac8a65e4f7eb4f7fb75dc06740e",
+          "Title": "สวดสั้น (Brief Prayer)",
+          "Body": "ช่วยเพื่อนใช้เวลาน้อยลง 50%",
+          "TitleEn": "Brief Prayer",
+          "BodyEn": "Helping a teammate takes 50% less time.",
+          "Images": []
+        },
+        {
+          "Id": "4fa1ca47aa1a4100ba0eeea0f5f7f3ea",
+          "Title": "ไม่ยอมแพ้ (Never Give Up)",
+          "Body": "ขณะแบกวิญญาณ ความเร็ว +50 แต่เวลาวิญญาณยังนับถอยหลัง",
+          "TitleEn": "Never Give Up",
+          "BodyEn": "While carrying a soul, speed +50, but the soul's timer keeps counting down.",
+          "Images": []
+        },
+        {
+          "Id": "a5acbcd819944da2bedb216a09a87f2f",
+          "Title": "ผู้ชำระ (The Washer)",
+          "Body": "เห็นออร่าไอเทมผ่านกำแพงในระยะ 20 ม.",
+          "TitleEn": "The Washer",
+          "BodyEn": "See item auras through walls within 20 m.",
+          "Images": []
+        },
+        {
+          "Id": "d0a4c13360b44dc09c669f55a26757c5",
+          "Title": "มองหลัง (Watch Behind)",
+          "Body": "มองรอบทิศได้ขณะทำแถบความคืบหน้า",
+          "TitleEn": "Watch Behind",
+          "BodyEn": "You can look in all directions while performing a progress-bar action.",
+          "Images": []
+        },
+        {
+          "Id": "5fdccef7fd2c4ecf98c115a1c3157a4f",
+          "Title": "ผู้เชี่ยวชาญเข็มฉีดยา (Syringe Specialist)",
+          "Body": "เดินได้ขณะใช้เข็มฉีดยาโดยความคืบหน้าไม่หยุด",
+          "TitleEn": "Syringe Specialist",
+          "BodyEn": "You can walk while using a syringe without stopping its progress.",
+          "Images": []
+        },
+        {
+          "Id": "1ec4142a9e4a4706972207b1242bd50a",
+          "Title": "ด้ายปริตร (Sacred Thread)",
+          "Body": "การมัดด้วยเชือกอยู่ได้ไม่จำกัดเวลา",
+          "TitleEn": "Sacred Thread",
+          "BodyEn": "Being tied up by rope lasts indefinitely.",
+          "Images": []
+        },
+        {
+          "Id": "802ba4ada17448efaee057f0ae568023",
+          "Title": "ทางหนีไฟ (Emergency Exit)",
+          "Body": "หลังออกจากจุดวาร์ป ความเร็ว +50 นาน 5 วิ และไม่โดนดาเมจ 1 วิ คูลดาวน์ 60 วิ",
+          "TitleEn": "Emergency Exit",
+          "BodyEn": "After leaving a warp point, speed +50 for 5 s and no damage taken for 1 s. Cooldown 60 s.",
+          "Images": []
+        },
+        {
+          "Id": "8befedf2de0e47e0be8ee20401ae6554",
+          "Title": "หลีกเลี่ยง (Evade)",
+          "Body": "เห็นออร่าของสิ่งช่วยชีวิต (ประตู ช่องกำแพง หลุม จุดวาร์ป ที่ซ่อน) ในระยะ 10 ม. คูลดาวน์ 15 วิ",
+          "TitleEn": "Evade",
+          "BodyEn": "See auras of life-saving things (doors, wall gaps, holes, warp points, hiding places) within 10 m. Cooldown 15 s.",
+          "Images": []
+        },
+        {
+          "Id": "b0d1873283e24e92a994fb35f97811dd",
+          "Title": "สเปรย์หมอก (Fog Spray)",
+          "Body": "โอกาส 50% ที่ใช้น้ำมนต์แล้วเพิ่มระดับการบังสายตา 1 ขั้น",
+          "TitleEn": "Fog Spray",
+          "BodyEn": "50% chance that using holy water raises the blindness level by 1 step.",
+          "Images": []
+        },
+        {
+          "Id": "0e71fbae8234470a9a7336716f81da2a",
+          "Title": "มือโลภ (Greedy Hands)",
+          "Body": "เปิดกล่องอุปกรณ์ที่ถูกเปิดไปแล้วได้อีก คูลดาวน์ 90 วิหลังเปิดสำเร็จ",
+          "TitleEn": "Greedy Hands",
+          "BodyEn": "You can open an equipment box that has already been opened. Cooldown 90 s after a successful open.",
+          "Images": []
+        },
+        {
+          "Id": "9adc4bcfb54f48efb7da3ca12f748a44",
+          "Title": "เมตตา (Compassion)",
+          "Body": "ช่วยเพื่อนสำเร็จแล้วฟื้น HP 20",
+          "TitleEn": "Compassion",
+          "BodyEn": "After successfully helping a teammate, recover 20 HP.",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "2b2df0ead1974568b74ca47464b0b25d",
+      "Title": "เพิร์คผู้คุม",
+      "TitleEn": "Warden perks",
+      "Entries": [
+        {
+          "Id": "88056d27cc704184b717bec15cdb71b8",
+          "Title": "Jump Scare",
+          "Body": "ลดระยะเสียงหัวใจเต้นเหลือ 8 ม.",
+          "TitleEn": "Jump Scare",
+          "BodyEn": "Reduces the heartbeat sound range to 8 m.",
+          "Images": []
+        },
+        {
+          "Id": "ec8db9931c544d97a8d985ef613600dd",
+          "Title": "Dark Magic",
+          "Body": "ลดคูลดาวน์สกิลเรียก 25%",
+          "TitleEn": "Dark Magic",
+          "BodyEn": "Reduces the cooldown of summoning skills by 25%.",
+          "Images": []
+        },
+        {
+          "Id": "40a7f501cde94c2c88975b24604940e0",
+          "Title": "Hard Armor",
+          "Body": "ถ้าผู้มาเยือนตีจากด้านหลัง อาวุธระยะประชิดของเขาจะพัง และเวลามึนของผู้คุมเพิ่ม 20%",
+          "TitleEn": "Hard Armor",
+          "BodyEn": "If a Visitor hits you from behind, their melee weapon breaks and the Warden's stun time is increased by 20%.",
+          "Images": []
+        },
+        {
+          "Id": "4b0fb996bf8944869572f98c3a1fe695",
+          "Title": "Auto Defense",
+          "Body": "หลังโดนตี 3 ครั้ง มีโอกาสเข้าสถานะอมตะพิเศษ",
+          "TitleEn": "Auto Defense",
+          "BodyEn": "After being hit 3 times, you have a chance to enter a special immortal state.",
+          "Images": []
+        },
+        {
+          "Id": "ce9c4370d3404b93b1fc1a4ccdd846ee",
+          "Title": "Struggle",
+          "Body": "ฆ่าผู้มาเยือนแล้วคะแนนการฆ่าเพิ่ม 50%",
+          "TitleEn": "Struggle",
+          "BodyEn": "Killing a Visitor gives 50% more kill score.",
+          "Images": []
+        },
+        {
+          "Id": "806b1ae617f147ac91d36b287a6eeaf1",
+          "Title": "Poltergeist",
+          "Body": "3 วินาทีหลังเป็นอมตะ เดินทะลุประตูหรือช่องกำแพงเพื่อพังได้ ความเร็วลดเล็กน้อย",
+          "TitleEn": "Poltergeist",
+          "BodyEn": "For 3 s after being immortal, you can walk through doors or wall gaps to break them, with slightly reduced speed.",
+          "Images": []
+        },
+        {
+          "Id": "8eb856b8e30a4d388dfdb2586ecc8b02",
+          "Title": "Helmet Armor",
+          "Body": "โอกาส 25% หลบสถานะมึน ซึ่งเพิ่มขึ้นเมื่อเพิร์คยังไม่ทำงาน",
+          "TitleEn": "Helmet Armor",
+          "BodyEn": "25% chance to resist stun, which increases while the perk is not active.",
+          "Images": []
+        },
+        {
+          "Id": "1a425797fb6345c6831120cbe40a9ebd",
+          "Title": "Walk Through",
+          "Body": "เดินผ่านยันต์ที่ทำงานอยู่ได้ ความเร็วลด 50% นาน 1.5 วิ คูลดาวน์ 30 วิ",
+          "TitleEn": "Walk Through",
+          "BodyEn": "You can walk through active talismans, with speed reduced by 50% for 1.5 s. Cooldown 30 s.",
+          "Images": []
+        },
+        {
+          "Id": "186d95bf48de473184f7d5602e5c634b",
+          "Title": "Drain Vitality",
+          "Body": "เมื่อพร้อมและตีผู้มาเยือน ความเร็วเขาลด 60 หน่วย คูลดาวน์ 30 วิ",
+          "TitleEn": "Drain Vitality",
+          "BodyEn": "When ready, hitting a Visitor lowers their speed by 60 units. Cooldown 30 s.",
+          "Images": []
+        },
+        {
+          "Id": "f425e5635c4749b1bf6f3e611c6e67a2",
+          "Title": "Special Receiver",
+          "Body": "เมื่อผู้มาเยือนอยู่ใน 10 ม. แจ้งตำแหน่งล่าสุดของเขา คูลดาวน์ 20 วิ",
+          "TitleEn": "Special Receiver",
+          "BodyEn": "When a Visitor is within 10 m, you are told their last position. Cooldown 20 s.",
+          "Images": []
+        },
+        {
+          "Id": "96b8a840e946459193596e2b82ac9cf4",
+          "Title": "Aftershock",
+          "Body": "เมื่อพร้อม การโจมตีครั้งถัดไปทำให้เป้าหมายหลุดอาวุธ คูลดาวน์ 30 วิ",
+          "TitleEn": "Aftershock",
+          "BodyEn": "When ready, your next attack makes the target drop their weapon. Cooldown 30 s.",
+          "Images": []
+        },
+        {
+          "Id": "f029c55709d34c51b629f2a883f34ba3",
+          "Title": "Serial Killer",
+          "Body": "ฆ่าผู้มาเยือนแล้วรีเซ็ตคูลดาวน์ทั้งหมด",
+          "TitleEn": "Serial Killer",
+          "BodyEn": "Killing a Visitor resets all cooldowns.",
+          "Images": []
+        },
+        {
+          "Id": "3967fc10409d48f99c7b62e69a738443",
+          "Title": "Infected Wound",
+          "Body": "ผู้มาเยือนที่โดนตีฟื้น HP ไม่ได้ทุกวิธี 30 วิ (ไม่ซ้อนกัน) คูลดาวน์ 30 วิ",
+          "TitleEn": "Infected Wound",
+          "BodyEn": "A hit Visitor cannot recover HP by any means for 30 s (does not stack). Cooldown 30 s.",
+          "Images": []
+        },
+        {
+          "Id": "bca26c2be429492bb8d41992d2bf8ceb",
+          "Title": "Pain Reflection",
+          "Body": "ขณะอมตะ ถ้าผู้มาเยือนตีโดน จะสะท้อนกลับ 15 ดาเมจ",
+          "TitleEn": "Pain Reflection",
+          "BodyEn": "While immortal, if a Visitor hits you, 15 damage is reflected back.",
+          "Images": []
+        },
+        {
+          "Id": "95fb1dcedac74667b8f5ff8c2cc4977a",
+          "Title": "Seek Blessing",
+          "Body": "เมื่อผู้มาเยือนสวดแท่นพิธีเกิน 10 วิ เห็นออร่าเขา 10 วิ",
+          "TitleEn": "Seek Blessing",
+          "BodyEn": "When a Visitor prays at an altar for more than 10 s, you see their aura for 10 s.",
+          "Images": []
+        },
+        {
+          "Id": "7d203d53f6e3402abd57ada636914f32",
+          "Title": "Fall Sound",
+          "Body": "เมื่อผู้มาเยือนกระโดดลงหลุม เห็นออร่าเขา 10 วิ",
+          "TitleEn": "Fall Sound",
+          "BodyEn": "When a Visitor jumps into a hole, you see their aura for 10 s.",
+          "Images": []
+        },
+        {
+          "Id": "479e2368d4c143da96cd8cc2c1fd91d7",
+          "Title": "Soul Binding",
+          "Body": "หลังฆ่า การชุบผู้มาเยือนคนนั้นใช้เวลานานขึ้น 2 วิ",
+          "TitleEn": "Soul Binding",
+          "BodyEn": "After a kill, reviving that Visitor takes 2 s longer.",
+          "Images": []
+        },
+        {
+          "Id": "b94d649bfadd419494ab8abf8d40b581",
+          "Title": "How Dare You!",
+          "Body": "หลังพิธีครบ 3 ครั้ง พลังโจมตี +6 นาน 120 วิ",
+          "TitleEn": "How Dare You!",
+          "BodyEn": "After 3 rituals are complete, attack power +6 for 120 s.",
+          "Images": []
+        },
+        {
+          "Id": "15a2ea94e52d43c3a2383c5d69e2649a",
+          "Title": "Hunter's Instinct",
+          "Body": "หลังฆ่า เห็นออร่าผู้มาเยือน 10 วิ (โหมดตัดนิวรณ์: เห็นออร่าผู้คุมอีกฝั่งแทน)",
+          "TitleEn": "Hunter's Instinct",
+          "BodyEn": "After a kill, see the Visitors' auras for 10 s (Cut Nivarana mode: see the opposing Warden's aura instead).",
+          "Images": []
+        },
+        {
+          "Id": "07ce21a4aa40432a9b3deb3c5cb93ed1",
+          "Title": "Seal",
+          "Body": "เมื่อกระโดดลงหลุม หลุมนั้นถูกปิด 30 วิ คูลดาวน์ 45 วิ",
+          "TitleEn": "Seal",
+          "BodyEn": "When you jump into a hole, that hole is sealed for 30 s. Cooldown 45 s.",
+          "Images": []
+        },
+        {
+          "Id": "bbf993b3db1d49ce8b46e9d64fc1a2de",
+          "Title": "Demon Assault",
+          "Body": "หลังฆ่าสำเร็จ แท่นพิธีของฝั่งตรงข้ามทั้งหมดถูกปิด 40 วิ",
+          "TitleEn": "Demon Assault",
+          "BodyEn": "After a successful kill, all of the opposing side's altars are disabled for 40 s.",
+          "Images": []
+        },
+        {
+          "Id": "535da4ca558744f3bef024ef2e4874bf",
+          "Title": "Devil's Mark",
+          "Body": "เมื่อลดความคืบหน้าของพิธี ผู้มาเยือนใน 10 ม. เห็นออร่า 5 วิ",
+          "TitleEn": "Devil's Mark",
+          "BodyEn": "When you reduce a ritual's progress, Visitors within 10 m see their aura for 5 s.",
+          "Images": []
+        },
+        {
+          "Id": "db867c84c443477b98fd3c5e31a0723a",
+          "Title": "Misfortune",
+          "Body": "เพิ่มการลดความคืบหน้าพิธีเป็น 25% คูลดาวน์ 60 วิ",
+          "TitleEn": "Misfortune",
+          "BodyEn": "Increases the ritual progress reduction to 25%. Cooldown 60 s.",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "fd4fd03240814cb9bc199d5794ee7b01",
+      "Title": "ไอเทม",
+      "TitleEn": "Items",
+      "Entries": [
+        {
+          "Id": "4694892dd7c647e38a3ea6ad5bd6130e",
+          "Title": "ไอเทมพิธี",
+          "Body": "• ธูป (Incense): ใช้จุดแท่นพิธี สวดและทำลายพิธีในโหมดกรงวิญญาณ\n• ตะปูสังฆวานร (Sanghavanara Nail): ใช้เหมือนธูป คือจุดแท่นพิธีเพื่อทำลายพิธีในโหมดกรงวิญญาณ",
+          "TitleEn": "Ritual items",
+          "BodyEn": "• Incense: used to light altars, pray, and destroy rituals in Cage of Souls mode.\n• Sanghavanara Nail: used like incense, i.e. lights an altar to destroy rituals in Cage of Souls mode.",
+          "Images": []
+        },
+        {
+          "Id": "87952ccebda64bbc9617bfc0734cb0bc",
+          "Title": "ไอเทมต่อสู้",
+          "Body": "• น้ำมนต์ (Holy Water): 15 ดาเมจ บังสายตา 3 วิ\n• ข้าวสารเสก (Blessed Rice): 5 ดาเมจ ใบ้สกิล 5 วิ\n• ไม้หวายเสก (Blessed Rattan Cane): 10 ดาเมจ มึน 1.5 วิ\n• ลูกประคำ (Rosary): 40 ดาเมจ\n• กับดักสายสิญจน์ (Sacred String Trap): 120 ดาเมจ มึน 2 วิ และเปิดออร่า 8 วิ\n• ยันต์ (Talisman): สร้างกำแพงที่ฝ่ายตรงข้ามผ่านไม่ได้ 2 วิ",
+          "TitleEn": "Combat items",
+          "BodyEn": "• Holy Water: 15 damage, blinds for 3 s\n• Blessed Rice: 5 damage, silences skills for 5 s\n• Blessed Rattan Cane: 10 damage, 1.5 s stun\n• Rosary: 40 damage\n• Sacred String Trap: 120 damage, 2 s stun, and shows the aura for 8 s\n• Talisman: creates a wall the opposing side cannot pass for 2 s",
+          "Images": []
+        },
+        {
+          "Id": "c45b187b74eb4075b4c5b86e14040ba8",
+          "Title": "ไอเทมฟื้นฟู",
+          "Body": "• ยา (Medicine): ฟื้น HP 50\n• เครื่องดื่ม (Drink): ฟื้น Stamina 80 และความเร็ว +50 นาน 2 วิ",
+          "TitleEn": "Recovery items",
+          "BodyEn": "• Medicine: restores 50 HP\n• Drink: restores 80 Stamina and +50 speed for 2 s",
+          "Images": []
+        },
+        {
+          "Id": "e496b0d2f1cb479f92b88aedc3a527d1",
+          "Title": "ดาเมจไอเทมในโหมดกรงวิญญาณ",
+          "Body": "ดาเมจของไอเทมขึ้นกับจำนวนพิธีที่ทำเสร็จ:\n• 0 พิธี = 1%\n• 1 พิธี = 10%\n• 2 พิธี = 50%\n• 3 พิธี = 100%\n\nจึงควรทำพิธีให้ครบก่อนเข้าสู้กับผู้คุม",
+          "TitleEn": "Item damage in Cage of Souls mode",
+          "BodyEn": "Item damage depends on the number of completed rituals:\n• 0 rituals = 1%\n• 1 ritual = 10%\n• 2 rituals = 50%\n• 3 rituals = 100%\n\nSo complete all the rituals before you go and fight the Warden.",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "b1d8d2b978614db2b360f62a7f8cbc09",
+      "Title": "แผนที่ (Maps)",
+      "TitleEn": "Maps",
+      "Entries": [
+        {
+          "Id": "e153dacc7e8e44fa9f210b0dfb6616ca",
+          "Title": "รายชื่อแมพทั้งหมด (16 แมพ)",
+          "Body": "1. โรงพยาบาลร้าง ตึก A\n2. หนองน้ำ\n3. วัดร้าง\n4. สุสานรถ\n5. โรงพยาบาลร้าง ตึก B\n6. ป่าโกงกาง\n7. วิสเซิลดาวน์ แมนชั่น\n8. มหาวิทยาลัยคันนายาว\n9. ไฮป์สตรีท\n10. เรือนครูสมัย\n11. หมู่บ้านโอโนะ\n12. ป่าขโมด\n13. อุทยานประวัติศาสตร์พิมาย\n14. สวนสนุกร้าง\n15. วัดศรีสุวรรณ (เก่า) โบสถ์จมน้ำ\n16. แพะเมืองผี\n\nเว็บไซต์ทางการยังไม่มีคำอธิบายรายแมพ แอดมินเพิ่มเคล็ดลับ/จุดสำคัญของแต่ละแมพได้ที่นี่",
+          "TitleEn": "Full map list (16 maps)",
+          "BodyEn": "1. Abandoned Hospital, Building A\n2. Swamp\n3. Abandoned Temple\n4. Car Graveyard\n5. Abandoned Hospital, Building B\n6. Mangrove Forest\n7. Whistledown Mansion\n8. Khan Na Yao University\n9. Hype Street\n10. Ruean Khru Samai\n11. Ono Village\n12. Khamot Forest\n13. Phimai Historical Park\n14. Abandoned Amusement Park\n15. Wat Si Suwan (old) — Sunken Chapel\n16. Phae Mueang Phi\n\nThe official website has no per-map descriptions yet. Admins can add tips / key locations for each map here.",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "5f71da8e6a614cd78eacdea121a9036c",
+      "Title": "ลิงก์และชุมชน",
+      "TitleEn": "Links and community",
+      "Entries": [
+        {
+          "Id": "8aeae9246c7c49f88a4bfae441710804",
+          "Title": "ช่องทางทางการ",
+          "Body": "• เว็บไซต์: https://www.homesweethomegame.com/\n• Steam: https://store.steampowered.com/app/2334220\n• Reddit: https://www.reddit.com/r/hshonline\n• YouTube: https://youtube.com/@hshonline\n• X: https://x.com/hshonline\n• Facebook (ไทย): https://facebook.com/homesweethomegame\n• Facebook (EN): https://facebook.com/hshogame\n• TikTok (ไทย): https://tiktok.com/@hshonline\n• TikTok (EN): https://tiktok.com/@hshogame\n• ติดต่อ: https://www.homesweethomegame.com/contact",
+          "TitleEn": "Official channels",
+          "BodyEn": "• Website: https://www.homesweethomegame.com/\n• Steam: https://store.steampowered.com/app/2334220\n• Reddit: https://www.reddit.com/r/hshonline\n• YouTube: https://youtube.com/@hshonline\n• X: https://x.com/hshonline\n• Facebook (Thai): https://facebook.com/homesweethomegame\n• Facebook (EN): https://facebook.com/hshogame\n• TikTok (Thai): https://tiktok.com/@hshonline\n• TikTok (EN): https://tiktok.com/@hshogame\n• Contact: https://www.homesweethomegame.com/contact",
+          "Images": []
+        },
+        {
+          "Id": "21fd68ea89e4433e90d01136535343b8",
+          "Title": "เกมอื่นในซีรีส์",
+          "Body": "Home Sweet Home (ภาค 1) · Home Sweet Home 2 · Home Sweet Home Survive · Home Sweet Home Online — ผู้พัฒนา/ผู้จัดจำหน่าย Yggdrazil Group Public Co., Ltd. (กรุงเทพฯ)",
+          "TitleEn": "Other games in the series",
+          "BodyEn": "Home Sweet Home (part 1) · Home Sweet Home 2 · Home Sweet Home Survive · Home Sweet Home Online — developer/publisher Yggdrazil Group Public Co., Ltd. (Bangkok)",
+          "Images": []
+        }
+      ]
+    }
+  ]
+}
