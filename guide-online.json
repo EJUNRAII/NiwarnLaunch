@@ -1,8 +1,8 @@
 {
   "Schema": 3,
   "Edition": "Online",
-  "Revision": 7,
-  "Updated": "2026-12-19T13:46:16.5111202Z",
+  "Revision": 8,
+  "Updated": "2026-12-19T13:46:19.0920237Z",
   "Source": "https://www.homesweethomegame.com/",
   "Categories": [
     {
@@ -940,14 +940,6 @@
       "Title": "ลิงก์และชุมชน",
       "TitleEn": "Links and community",
       "Entries": [
-        {
-          "Id": "21fd68ea89e4433e90d01136535343b8",
-          "Title": "เกมอื่นในซีรีส์",
-          "Body": "Home Sweet Home (ภาค 1) · Home Sweet Home 2 · Home Sweet Home Survive · Home Sweet Home Online — ผู้พัฒนา/ผู้จัดจำหน่าย Yggdrazil Group Public Co., Ltd. (กรุงเทพฯ)",
-          "TitleEn": "Other games in the series",
-          "BodyEn": "Home Sweet Home (part 1) · Home Sweet Home 2 · Home Sweet Home Survive · Home Sweet Home Online — developer/publisher Yggdrazil Group Public Co., Ltd. (Bangkok)",
-          "Images": []
-        },
         {
           "Id": "8aeae9246c7c49f88a4bfae441710804",
           "Title": "ช่องทางทางการ",
