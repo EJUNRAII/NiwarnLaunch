@@ -1,0 +1,55 @@
+{
+  "Schema": 3,
+  "Edition": "Survive",
+  "Revision": 1,
+  "Updated": "2026-12-19T00:00:00Z",
+  "Source": "https://www.homesweethomegame.com/",
+  "Categories": [
+    {
+      "Id": "2db9b9ed2bb1406888d7676244a6cfeb",
+      "Title": "เริ่มต้นสำหรับผู้เล่นใหม่",
+      "TitleEn": "",
+      "Entries": [
+        {
+          "Id": "e6bbaee9ded843919dcc2ca839cc8040",
+          "Title": "Home Sweet Home Survive คืออะไร",
+          "Body": "คู่มือนี้เป็นของ Home Sweet Home Survive โดยเฉพาะ แยกจากคู่มือของ Home Sweet Home Online (สลับดูได้โดยเลือกเกมที่คลังเกมด้านซ้าย)\n\nตอนนี้ยังเป็นหน้าเริ่มต้น แอดมินสามารถเพิ่มหมวดและรายการของเกมนี้ได้ตลอดเวลา — ทุกคนจะเห็นการเปลี่ยนแปลงภายในประมาณ 1 นาที",
+          "TitleEn": "What is Home Sweet Home Survive?",
+          "BodyEn": "This guide belongs to Home Sweet Home Survive only and is separate from the Home Sweet Home Online guide (switch by choosing the game in the library on the left).\n\nIt is a starter page for now — admins can add categories and entries for this game at any time, and everybody sees the changes within about 1 minute.",
+          "Images": []
+        },
+        {
+          "Id": "6e6fb36774dd4993b8b9adafb33d9d0f",
+          "Title": "การใช้แลนเชอร์กับ Survive",
+          "Body": "• เลือก Survive ที่คลังเกมด้านซ้าย\n• กดเลือกไฟล์ HSHO.exe ของ Survive (แยกจากของ Online)\n• เลือกช่องเซิร์ฟเวอร์ Release สำหรับเล่นปกติ แล้วกด PLAY\n• ถ้าเกมมีปัญหา ลองแท็บยูทิลิตี้: ตรวจสอบไฟล์เกม, แก้ CA, ซ่อมเครือข่าย, แก้ Fatal error\n• เลขเวอร์ชันแลนเชอร์ที่ใช้อยู่แสดงที่มุมขวาล่างของหน้าต่างเสมอ",
+          "TitleEn": "Using the launcher with Survive",
+          "BodyEn": "• Choose Survive in the library on the left\n• Select the HSHO.exe of Survive (separate from the Online one)\n• Keep the Release server channel for normal play, then press PLAY\n• If the game has problems, try the UTILITIES tab: verify game files, fix CA, repair network, fix fatal error\n• The launcher version you are running is always shown in the bottom-right corner of the window",
+          "Images": []
+        }
+      ]
+    },
+    {
+      "Id": "21e3b3c09b1d434488c17572ef4058f4",
+      "Title": "ลิงก์และชุมชน",
+      "TitleEn": "",
+      "Entries": [
+        {
+          "Id": "a1a478fcbd0d4d6896f7150efb494a05",
+          "Title": "ช่องทางทางการ",
+          "Body": "• เว็บไซต์: https://www.homesweethomegame.com/\n• ติดต่อ: https://www.homesweethomegame.com/contact",
+          "TitleEn": "Official channels",
+          "BodyEn": "• Website: https://www.homesweethomegame.com/\n• Contact: https://www.homesweethomegame.com/contact",
+          "Images": []
+        },
+        {
+          "Id": "9dddca6ee3ad4b4290c077695e3672f8",
+          "Title": "เกมอื่นในซีรีส์",
+          "Body": "Home Sweet Home (ภาค 1) · Home Sweet Home 2 · Home Sweet Home Survive · Home Sweet Home Online — ผู้พัฒนา/ผู้จัดจำหน่าย Yggdrazil Group Public Co., Ltd. (กรุงเทพฯ)",
+          "TitleEn": "Other games in the series",
+          "BodyEn": "Home Sweet Home (part 1) · Home Sweet Home 2 · Home Sweet Home Survive · Home Sweet Home Online — developer/publisher Yggdrazil Group Public Co., Ltd. (Bangkok)",
+          "Images": []
+        }
+      ]
+    }
+  ]
+}
