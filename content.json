@@ -1,6 +1,13 @@
 {
   "Announcements": [],
-  "Updates": [],
+  "Updates": [
+    {
+      "Id": "6ee9430021b84aa195ee474a96e00531",
+      "Title": "LAUNCHER BIG UPDATE!",
+      "Body": "เราได้ทำการ Rework UI ทั้งหมดของลันเชอร์ใหม่ทั้งหมด เพื่อเพิ่มประสิทธิภาพในการใช้",
+      "Date": "2026-12-19T10:50:19.8081876Z"
+    }
+  ],
   "PromoOnlineFiles": [
     "promo/9481312d1889.jpg",
     "promo/d61a89810a01.jpg",
