@@ -1,8 +1,8 @@
 {
   "Schema": 3,
   "Edition": "Online",
-  "Revision": 6,
-  "Updated": "2026-12-19T13:46:15.2518498Z",
+  "Revision": 7,
+  "Updated": "2026-12-19T13:46:16.5111202Z",
   "Source": "https://www.homesweethomegame.com/",
   "Categories": [
     {
@@ -941,19 +941,19 @@
       "TitleEn": "Links and community",
       "Entries": [
         {
-          "Id": "8aeae9246c7c49f88a4bfae441710804",
-          "Title": "ช่องทางทางการ",
-          "Body": "• เว็บไซต์: https://www.homesweethomegame.com/\n• Steam: https://store.steampowered.com/app/2334220\n• Reddit: https://www.reddit.com/r/hshonline\n• YouTube: https://youtube.com/@hshonline\n• X: https://x.com/hshonline\n• Facebook (ไทย): https://facebook.com/homesweethomegame\n• Facebook (EN): https://facebook.com/hshogame\n• TikTok (ไทย): https://tiktok.com/@hshonline\n• TikTok (EN): https://tiktok.com/@hshogame\n• ติดต่อ: https://www.homesweethomegame.com/contact",
-          "TitleEn": "Official channels",
-          "BodyEn": "• Website: https://www.homesweethomegame.com/\n• Steam: https://store.steampowered.com/app/2334220\n• Reddit: https://www.reddit.com/r/hshonline\n• YouTube: https://youtube.com/@hshonline\n• X: https://x.com/hshonline\n• Facebook (Thai): https://facebook.com/homesweethomegame\n• Facebook (EN): https://facebook.com/hshogame\n• TikTok (Thai): https://tiktok.com/@hshonline\n• TikTok (EN): https://tiktok.com/@hshogame\n• Contact: https://www.homesweethomegame.com/contact",
-          "Images": []
-        },
-        {
           "Id": "21fd68ea89e4433e90d01136535343b8",
           "Title": "เกมอื่นในซีรีส์",
           "Body": "Home Sweet Home (ภาค 1) · Home Sweet Home 2 · Home Sweet Home Survive · Home Sweet Home Online — ผู้พัฒนา/ผู้จัดจำหน่าย Yggdrazil Group Public Co., Ltd. (กรุงเทพฯ)",
           "TitleEn": "Other games in the series",
           "BodyEn": "Home Sweet Home (part 1) · Home Sweet Home 2 · Home Sweet Home Survive · Home Sweet Home Online — developer/publisher Yggdrazil Group Public Co., Ltd. (Bangkok)",
+          "Images": []
+        },
+        {
+          "Id": "8aeae9246c7c49f88a4bfae441710804",
+          "Title": "ช่องทางทางการ",
+          "Body": "• เว็บไซต์: https://www.homesweethomegame.com/\n• Steam: https://store.steampowered.com/app/2334220\n• Reddit: https://www.reddit.com/r/hshonline\n• YouTube: https://youtube.com/@hshonline\n• X: https://x.com/hshonline\n• Facebook (ไทย): https://facebook.com/homesweethomegame\n• Facebook (EN): https://facebook.com/hshogame\n• TikTok (ไทย): https://tiktok.com/@hshonline\n• TikTok (EN): https://tiktok.com/@hshogame\n• ติดต่อ: https://www.homesweethomegame.com/contact",
+          "TitleEn": "Official channels",
+          "BodyEn": "• Website: https://www.homesweethomegame.com/\n• Steam: https://store.steampowered.com/app/2334220\n• Reddit: https://www.reddit.com/r/hshonline\n• YouTube: https://youtube.com/@hshonline\n• X: https://x.com/hshonline\n• Facebook (Thai): https://facebook.com/homesweethomegame\n• Facebook (EN): https://facebook.com/hshogame\n• TikTok (Thai): https://tiktok.com/@hshonline\n• TikTok (EN): https://tiktok.com/@hshogame\n• Contact: https://www.homesweethomegame.com/contact",
           "Images": []
         }
       ]
