@@ -1,14 +1,5 @@
 {
-  "Announcements": [
-    {
-      "Id": "e9d704e7b7c9422f901b912f4c543aac",
-      "Title": "Balance adjustment",
-      "Body": "[img=100]https://image.makewebeasy.net/makeweb/0/8hVEq03bV/DefaultData/4v4_Loadingscreen_00.png?v=202305101549[/img]\r\nBuffs\r\n• \r\n\r\nNerfs\r\n• \r\n\r\nBug fixes\r\n• \r\n\r\nNotes\r\n• ",
-      "Image": "",
-      "Tag": "Balance",
-      "Date": "2026-12-19T13:43:32.9643298Z"
-    }
-  ],
+  "Announcements": [],
   "Updates": [
     {
       "Id": "6ee9430021b84aa195ee474a96e00531",
