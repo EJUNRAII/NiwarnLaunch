@@ -1,5 +1,14 @@
 {
-  "Announcements": [],
+  "Announcements": [
+    {
+      "Id": "10a2edd275f2425ebd7a7f73a7b8cd84",
+      "Title": "Balance adjustment",
+      "Body": "Buffs\r\n• \r\n[img=50]https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Ratri.png?v=202305101549[/img]\r\n\r\n\r\n\r\nNerfs\r\n• \r\n\r\nBug fixes\r\n• \r\n\r\nNotes\r\n• ",
+      "Image": "https://image.makewebeasy.net/makeweb/m_1920x0/8hVEq03bV/DefaultData/Ratri.png?v=202305101549",
+      "Tag": "Balance",
+      "Date": "2026-12-19T13:44:37.340482Z"
+    }
+  ],
   "Updates": [
     {
       "Id": "6ee9430021b84aa195ee474a96e00531",
