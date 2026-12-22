@@ -1,5 +1,16 @@
 {
-  "Announcements": [],
+  "Announcements": [
+    {
+      "Id": "b6a2992290fa4174b83488bc39138d11",
+      "Title": "",
+      "Body": "",
+      "TitleEn": "",
+      "BodyEn": "📢 SERVER UPDATE ANNOUNCEMENT:\r\n\r\nBUG:\r\n\r\nFIXED: แก้บัคคูลดาวน์ ยาสั่ง และ ลุงจัน\r\nFIXED: แก้บัคฟิสิกส์ทั้งหมดของเวโรน่า\r\nFIXED: แก้บัคเอฟเฟคดาบ Blade Of Immortality ของเวโรน่า\r\nFIXED: แก้ให้ Immortal Success ขึ้นตามปกติ\r\nFIXED: แก้บัคไม้หวาย amethyst ไม่ขึ้นบางครั้งที่ตี\r\nFIXED: แก้ Physics สกิน Victorian\r\nFIXED: แก้เสียงปักธูป ปักตะปู ให้ได้ยินแค่ผี\r\nFIXED: แก้บัคเสาไฟไม่มีแสง\r\nFIXED: แก้บัค PARTICLE ของคำสาป ยาสั่ง ให้ขึ้นแค่เฉพาะของยาสั่งเท่านั้น\r\nFIXED: แก้บัคอนิเมชั่นของ คามิโกะ เมื่อกดใช้คำสาป SPECTATOR\r\n\r\nSERVER SYSTEM:\r\n\r\nUPDATE: แก้การใช้ CPU กับ GPU ให้น้อยลง\r\nUPDATE: แก้ให้ระบบ PEER TO PEER ลด LATENCY ลงและเพิ่มความลื่นขึ้น\r\nUPDATE: OPTIMIZE SHADOW ให้กระตุกน้อยลง\r\nUPDATE: ลดพื้นที่ของไฟล์ให้เล็กลง\r\n\r\nSYSTEM REWORK:\r\n\r\nREWORK: คำสาปของ คามิโก\r\n[img=20]post/b54df7c02abc.png[/img]\r\nะ\r\nREWORK: แสงแมพบางส่วน\r\nREWORK: ลบ PARTICLE P_Ambient_Dust ออกจากทุกแมพในเกม และ PARTICLE P_Raining ออกจากทุกแมพในเกมเช่นเดียวกัน\r\nREWORK: เพิ่ม STAMINA SYSTEM ให้บอททุกตัวภายในเกม\r\nREWORK: เพิ่มเสียง DIALOG ให้บอททุกตัวภายในเกม",
+      "Image": "post/51930ed13984.png",
+      "Tag": "Balance",
+      "Date": "2026-12-22T11:06:15.1557587Z"
+    }
+  ],
   "Updates": [
     {
       "Id": "6ee9430021b84aa195ee474a96e00531",
